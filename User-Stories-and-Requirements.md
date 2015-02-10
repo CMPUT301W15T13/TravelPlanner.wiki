@@ -1,8 +1,74 @@
 # Use Cases  
 
 ### Use Case Name
-**Participating Actors**:  
-**Goal**:  
+**Participating Actors**: Claimant  
+**Goal**:Create an expense claim  
+**Trigger**: 
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  Click an "Add Claim" button  
+2.  Input all required field data  
+3.  Submit the claim
+
+**Exceptions**:  
+2.  Claimant does not enter a claim name  
+2.1  Visual display reminding the user to fill in the field
+
+### Use Case Name
+**Participating Actors**: User  
+**Goal**: Log in  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1. User opens the app  
+2. Prompt user for account creation or selection  
+3. Select pre-existing account  
+4. Display account specific home screen
+
+**Exceptions**:  
+3. Invalid account name
+3.1 Alert user to try again or create a new account  
+
+### Use Case Name
+**Participating Actors**: Claimant
+**Goal**:  Editing/Deleting a claim
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+
+### Use Case Name
+**Participating Actors**:  Claimant  
+**Goal**: Sort the claims by tag or date  
 **Trigger**:  
 **Pre-condition**:  
 **Post-Condition**: 
@@ -21,8 +87,8 @@
 1.1  
 
 ### Use Case Name
-**Participating Actors**:  
-**Goal**:  
+**Participating Actors**: Claimant  
+**Goal**: Adding or editing a tag to a claim   
 **Trigger**:  
 **Pre-condition**:  
 **Post-Condition**: 
@@ -41,8 +107,210 @@
 1.1  
 
 ### Use Case Name
-**Participating Actors**:  
-**Goal**:  
+**Participating Actors**: Claimant  
+**Goal**: Create an expense item for a claim   
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**: Claimant  
+**Goal**: Edit or delete an expense item (note part of editing will be viewing) 
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**: Claimant  
+**Goal**: Add a photo receipt to an editable expense item
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1. <64K 
+
+### Use Case Name
+**Participating Actors**: Claimant  
+**Goal**: View/edit/delete a receipt  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**: Claimant  
+**Goal**: Submit a claim for approval  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1. Incompleteness indicator
+
+### Use Case Name
+**Participating Actors**: Claimant   
+**Goal**: View a returned or approved claim  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1    
+
+### Use Case Name
+**Participating Actors**: Approver  
+**Goal**: View details of a submitted claim
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**:Approver    
+**Goal**: Return an expense claim  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**: Approver   
+**Goal**: Approve a submitted claim  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+
+### Use Case Name
+**Participating Actors**: Approver   
+**Goal**: Comment a submitted claim    
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+
+### Use Case Name
+**Participating Actors**: Approver    
+**Goal**: View the receipt of a submitted claim    
 **Trigger**:  
 **Pre-condition**:  
 **Post-Condition**: 
