@@ -1,11 +1,70 @@
-## Use Cases  
+# Use Cases  
 
+### Use Case Name
+**Participating Actors**:  
+**Goal**:  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
 
+**Basic Flow**:  
+1.  
+2.  
 
-## User Story Tests
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**:  
+**Goal**:  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+### Use Case Name
+**Participating Actors**:  
+**Goal**:  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  
+2.  
+
+**Exceptions**:  
+1.1  
+
+# User Story Tests
 
 ### 01.01.01
-_Test a regular name and a starting date preceding an end date is accepted_  
+_As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel._  
+**1.** Test a regular name and a starting date preceding an end date is accepted  
 
     String name = "Matthew";
     Date startDate = new Date(100), endDate = newDate(120);
@@ -14,6 +73,19 @@ _Test a regular name and a starting date preceding an end date is accepted_
     assertTrue("Claim name is wrong", claim.getName().equals(name));
     assertTrue("Claim startDate is wrong", claim.getStartDate().equals(startDate));
     assertTrue("Claim name is wrong", claim.getEndDate().equals(endDate));
+
+
+**2.** Test that you can't add an end date that occurs after the start date.  
+
+    String name = nameEditText.getText().toString();
+    Date startDate = startDatePicker.getDate(), endDate = endDatePicker.getDate();
+    Claim claim = null;
+    if(startDate > endDate){
+        Toast.makeText(this, "Make the end date after start date", Toast.LENGTH_SHORT).show();
+    } else {
+        claim = new Claim(name, startDate, endDate);
+    }
+    assertTrue("Claim with improper dates was added", claim == null);
 
 ### 01.02.01
 _Description_
