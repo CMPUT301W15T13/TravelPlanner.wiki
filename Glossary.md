@@ -1,4 +1,4 @@
-**Expense Claim**: A container for the expense items.
+**Expense Claim**: A container for the expense items.  
 **User**:  Anyone using the app  
 **Claimant**:  A _user_ who is creating and  submitting one or more _expense claims_  
 **Claim Status**:  The current state of a claim which denotes if it's editable and ...  
