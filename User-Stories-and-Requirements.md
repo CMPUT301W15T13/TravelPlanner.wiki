@@ -62,6 +62,8 @@
 
 # User Story Tests
 
+## Expense Claims / Overall
+
 ### 01.01.01
 _As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel._  
 **1.** Test a regular name and a starting date preceding an end date is accepted  
@@ -112,6 +114,8 @@ _As a claimant, I want entered information to be remembered, so that I do not lo
 
     #
 
+## Expense Claims / Listing
+
 ### 02.01.01
 _As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts._  
 
@@ -121,6 +125,9 @@ _As a claimant, I want to list all my expense claims, showing for each claim: th
 _As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible._  
 
     #
+
+## Expense Claims / Tags
+
 
 ### 03.01.01
 _As a claimant, I want to give an expense claim one or more alphanumeric tags, so that claims can be organized by me into groups._  
@@ -136,6 +143,9 @@ _As a claimant, I want to manage my personal use of tags by listing the availabl
 _As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags._  
 
     #
+
+
+##Expense Items / Overall
 
 ### 04.01.01
 _As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency._  
@@ -177,99 +187,107 @@ _As a claimant, I want to delete an expense item while changes are allowed._
 _As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface._
 
     #
+## Expense Items / Listing
 
 ### 05.01.01
-_Description_
+_As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator._  
 
     #
 
+## Expense Items / Receipts
+
 ### 06.01.01
-_Description_
+_As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost._  
 
     #
 
 ### 06.02.01
-_Description_
+_As a claimant, I want to view any attached photographic receipt for an expense item._
 
     #
 
 ### 06.03.01
-_Description_
+_As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken._  
 
     #
 
 ### 06.04.01
-_Description_
+_As a sysadmin, I want each receipt image file to be under 65536 bytes in size._
 
     #
 
 
 ### 07.01.01
-_Description_
+_As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags)._  
 
     #
 
 ### 07.02.01
-_Description_
+_As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items._  
 
     #
 
 ### 07.03.01
-_Description_
+_As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information._  
 
     #
 
 ### 07.04.01
-_Description_
+_As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags)._  
 
     #
 
 ### 07.05.01
-_Description_
+_As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim._  
 
     #
 
+##Expense Claims / Approval  
+
 ### 08.01.01
-_Description_
+_As an approver, I want to view a list of all the expense claims that were submitted for approval, which have their claim status as submitted, showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name._  
 
     #
 
 ### 08.02.01
-_Description_
+_As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first._  
 
     #
 
 ### 08.03.01
-_Description_
-
+_As an approver, I want to view all the details of a submitted expense claim._  
+  
     #
 
 ### 08.04.01
-_Description_
+_As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt._  
 
     #
 
 ### 08.05.01
-_Description_
-
+_As an approver, I want to view any attached photographic receipt for an expense item._  
+  
     #
 
 ### 08.06.01
-_Description_
+_As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment._
 
     #
 
 ### 08.07.01
-_Description_
+_As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim._  
 
     #
 
 ### 08.08.01
-_Description_
+_As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim._  
 
     #
 
-### 09.01.01
-_Description_
+##Expense Claims / Offline
 
+
+### 09.01.01
+_As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity._  
+ 
     #
