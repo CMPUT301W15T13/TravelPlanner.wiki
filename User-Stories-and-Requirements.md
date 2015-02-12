@@ -42,7 +42,8 @@
 4. Display account specific home screen
 
 **Exceptions**:  
-3. Invalid account name
+2. User can choose to be Approver  
+3. Invalid account name  
 3.1 Alert user to try again or create a new account  
 
 ### Use Case Name
@@ -59,11 +60,24 @@
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant opens the app  
+2. Claimant logs in  
+3. Claimant click on claim menu  
+4. Claimant Long clicks on the pre-created Claim in claim menu  
+5. Pop up option menu shows on the screen for Claimant to Choose either to Edit or Delete the Claim  
+6. Claimant decides whether to Delete or Edit the Claim  
+7.1.1. Claimant click on Edit, editing claim window opens and Claimant edits the claim  
+7.1.2. Claimant click on ok button to finish editing claim and return to previous claim menu window  
+7.2.1. Claimant click on Delete, the new pop up shows up to verify the user's action  
+7.2.2. Claimant click on ok button to delete the claim  
+7.2.3. The window now returns to the claim menu window after the deletion is complete  
 
 **Exceptions**:  
-1.1  
+2. Claimant login with invalid credentials  
+4. There is no claim in claim menu  
+5. Claimant chooses other options in the pop up option menu  
+7.2.1. Claimant do not verify he's action to delete the claim  
+
 
 
 ### Use Case Name
@@ -80,11 +94,20 @@
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant opens the app  
+2. Claimant logs in  
+3. Claimant click on claim menu  
+4. Claimant click on the left upper corner for the filter/sort menu  
+5. Filter popup window opens for Claimant to decide whether to sort claims by tag or date  
+5.1. Claimant click on tag  
+5.2. Claimant click on date  
+6. Popup window disappears and returns to the claim menu windows  
+7. Claim menu is sorted
 
 **Exceptions**:  
-1.1  
+2. Claimant logs with invalid credentials  
+5. Claimant doesnt click on any of the options on filter/sort menu  
+7. There is no claim in claim menu
 
 ### Use Case Name
 **Participating Actors**: Claimant  
@@ -100,11 +123,21 @@
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant opens the app  
+2. Claimant logs in  
+3. Claimant click on claim menu  
+4. Claimant long clicks on claim  
+5. Claimant clicks on Edit option once long click pop up menu is visible  
+6.1. Claimant edits tag  
+6.2. Claimant adds tag if there is pre-existing tag on the claim  
+7. Claimant click on ok button to finish editing  
+8. Returns to the claim menu window  
+
 
 **Exceptions**:  
-1.1  
+2. Claimant logs in with invalid credentials  
+4. There is no claim on claim menu  
+
 
 ### Use Case Name
 **Participating Actors**: Claimant  
@@ -120,8 +153,9 @@
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant opens the app  
+2. Claimant logs in  
+3. Claimant click on claim menu  
 
 **Exceptions**:  
 1.1  
