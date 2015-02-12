@@ -21,6 +21,6 @@ James
 read over part 2 and looked at eachothers assignment part 1
 no blocker atm
 
-Edwind
+Edwin
 Read part 2 and project requirement doesn't see us having too much of an issue 
 no blockers 
