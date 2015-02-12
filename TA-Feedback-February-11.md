@@ -13,9 +13,7 @@
  * the storyboard is huge! Just do " a non-trivial but coherent scenario of using your application" it does not need to be the entire app, or include alternate flows.
  * your storyboard does need some extra information such as labels for transitions describing what the system has done etc.. You also need to describe what the user is trying to accomplish
  * your .svg files don't work in firefox, please find a way to make them work there. Perhaps export from inkscape to plain svg?
- * make sure that your UI lines up with your usecases (anything mentioned in the 
- * Why is there a save button and a submit button on UI:ClaimView?
- * There is a button to take me to the application settings, but no application settings in the mockups.
+ * make sure that your UI lines up with your usecases (anything mentioned in the uses cases should show up in the mockups)
 
 # Release Planning
 
