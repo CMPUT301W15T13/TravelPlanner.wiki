@@ -449,46 +449,13 @@ _As a claimant, I want to filter the list of expense claims by tags, to show onl
 
 ##Expense Items / Overall
 
-### 04.01.01
-_As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency._  
-
-    #
-
-### 04.02.01
-_As a claimant, I want the category for an expense item to be one of air fare, ground transport, vehicle rental, private automobile, fuel, parking, registration, accommodation, meal, or supplies._
-
-    #
-
-### 04.03.01
-_As a claimant, I want the currency for an expense amount to be one of CAD, USD, EUR, GBP, CHF, JPY, or CNY._  
-
-    #
-
-### 04.04.01
-_As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing._  
-
-    #
 
 ### 04.05.01
 _As a claimant, I want to view an expense item and its details._  
  
     #
 
-### 04.06.01
-_As a claimant, I want to edit an expense item while changes are allowed._
 
-    #
-
-
-### 04.07.01
-_As a claimant, I want to delete an expense item while changes are allowed._
-
-    #
-
-### 04.08.01
-_As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface._
-
-    #
 ## Expense Items / Listing
 
 ### 05.01.01
@@ -514,7 +481,7 @@ _As a claimant, I want to delete any attached photographic receipt on an editabl
     #
 
 ### 06.04.01
-_As a sysadmin, I want each receipt image file to be under 65536 bytes in size._
+_As a sysadmin, I want each receipt image1 to 2 month file to be under 65536 bytes in size._
 
     #
 
@@ -571,20 +538,6 @@ _As an approver, I want to view any attached photographic receipt for an expense
   
     #
 
-### 08.06.01
-_As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment._
-
-    #
-
-### 08.07.01
-_As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim._  
-
-    #
-
-### 08.08.01
-_As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim._  
-
-    #
 
 ##Expense Claims / Offline
 
