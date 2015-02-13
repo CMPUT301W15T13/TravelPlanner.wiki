@@ -301,6 +301,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 1. Incompleteness indicator 
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
+
 ### G2
 **Participating Actors**: Claimant   
 **Goal**: Edit a returned claim
@@ -315,6 +317,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 2.1 Claimant is not able to change the name (?)    
   
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
+
 ### G3
 **Participating Actors**: Claimant   
 **Goal**: Cannot edit a approved claim
@@ -347,6 +351,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Exceptions**:  
 1.1    
+
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
 
 ### H1
 **Participating Actors**: Approver  
