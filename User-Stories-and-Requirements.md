@@ -367,6 +367,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Approver clicks the back button  
 4. Display returns to the list of all claims   
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
 ### H2
 **Participating Actors**:Approver    
@@ -381,6 +382,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Approver is visually alerted that he has returned the claim  
 4. Display returns to the list of submitted claims but does not include the returned claim.   
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
 ### H3
 **Participating Actors**: Approver   
@@ -395,6 +397,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Approver is visually alerted that he has approved the claim  
 4. Display returns to the list of submitted claims but does not include the approved claim.   
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
 ### H4
 **Participating Actors**: Approver   
@@ -415,6 +418,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 9. Approver clicks the submit button.
 10. Display returns to the claim list screen.  
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
 ### H5
 **Participating Actors**: Approver    
@@ -433,7 +437,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 7. Approver clicks submit or back.  
 8. Display returns to the list of claim items.  
 
-
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
 ### Use Case Name: J1 - Login
 **Participating Actors**: User  
