@@ -13,4 +13,4 @@
 |The following Links to articles contain potentially helpful information about travel planners|
 |---|
 |[How to deduct travel expenses and save money](http://business.financialpost.com/2013/01/21/travel-for-business-heres-how-to-deduct-your-travel-expenses-and-save-money/)|
-[Can't control your spending? There's an App for that](http://www.forbes.com/sites/samanthasharf/2014/04/02/cant-control-your-spending-theres-an-app-for-that-but-does-it-work/)
+|[Can't control your spending? There's an App for that](http://www.forbes.com/sites/samanthasharf/2014/04/02/cant-control-your-spending-theres-an-app-for-that-but-does-it-work/)|
