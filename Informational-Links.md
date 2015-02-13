@@ -8,4 +8,4 @@
 
 |The following Links to articles contain information about travel planners|
 |---|
-http://business.financialpost.com/2013/01/21/travel-for-business-heres-how-to-deduct-your-travel-expenses-and-save-money/
+|http://business.financialpost.com/2013/01/21/travel-for-business-heres-how-to-deduct-your-travel-expenses-and-save-money/|
