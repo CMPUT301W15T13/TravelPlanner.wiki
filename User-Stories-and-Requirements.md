@@ -407,45 +407,46 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 1.1    
 
-### Use Case Name
+### H1
 **Participating Actors**: Approver  
 **Goal**: View details of a submitted claim
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: Approver is looking at a list of all submitted claims.    
+**Post-Condition**: Approver has seen the details of the claim and has returned to the list view. 
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**:US08.03.01    
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Approver clicks on the claim he wishes to see    
+2. Display changes to list all of the details of the selected claim    
+3. Approver clicks the back button  
+4. Display returns to the list of all claims   
 
-**Exceptions**:  
-1.1  
 
-### Use Case Name
+### H2
 **Participating Actors**:Approver    
 **Goal**: Return an expense claim  
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**:Approver is looking at the list of all submitted claims    
+**Post-Condition**: Approver has returned the claim and can no longer see it in the list of all submitted claims.   
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**: US08.07.01    
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Approver clicks on the claim he wants to return   
+2. Approver clicks on the Return button
+3. Approver is visually alerted that he has returned the claim  
+4. Display returns to the list of submitted claims but does not include the returned claim.   
 
-**Exceptions**:  
-1.1  
+
 
 ### Use Case Name
 **Participating Actors**: Approver   
