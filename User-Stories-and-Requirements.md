@@ -1,6 +1,6 @@
 # Use Cases  
 
-### Use Case Name
+### Use Case Name: A1: Add Claim
 **Participating Actors**: Claimant  
 **Goal**:Create an expense claim  
 **Trigger**: 
@@ -10,7 +10,7 @@
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**:  US01.01.01
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -22,31 +22,9 @@
 2.  Claimant does not enter a claim name  
 2.1  Visual display reminding the user to fill in the field
 
-### Use Case Name
-**Participating Actors**: User  
-**Goal**: Log in  
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
 
-**Basic Flow**:  
-1. User opens the app  
-2. Prompt user for account creation or selection  
-3. Select pre-existing account  
-4. Display account specific home screen
 
-**Exceptions**:  
-2. User can choose to be Approver  
-3. Invalid account name  
-3.1 Alert user to try again or create a new account  
-
-### Use Case Name
+### Use Case Name: A
 **Participating Actors**: Claimant
 **Goal**:  Editing/Deleting a claim
 **Trigger**:  
@@ -361,6 +339,31 @@
 
 **Exceptions**:  
 1.1  
+
+### Use Case Name: J1 - Login
+**Participating Actors**: User  
+**Goal**: Log in  
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1. User opens the app  
+2. Prompt user for account creation or selection  
+3. Select pre-existing account  
+4. Display account specific home screen
+
+**Exceptions**:  
+2. User can choose to be Approver  
+3. Invalid account name  
+3.1 Alert user to try again or create a new account  
+
 
 # User Story Tests
 
