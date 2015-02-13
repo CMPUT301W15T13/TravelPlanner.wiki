@@ -466,15 +466,12 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### Use Case Name: J2 - Offline Usage
 **Participating Actors**: User  
 **Goal**: Access app offline
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
+**Trigger**: User accesses the app without internet connectivity.
+**Pre-condition**:  -
+**Post-Condition**: User can perform action such as editing and adding claims and have them update automatically when internet connectivity is restored.
+**Qualities**:  Enables the app to be used in any environment.
+**Constraints**: No internet activity
+**Notes**: US09.01.01 
 
 **Basic Flow**:  
 1. User opens the app  
