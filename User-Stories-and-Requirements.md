@@ -87,10 +87,10 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 **Open Issues**:  
 
 **Basic Flow**:  
-1. Claimant long clicks on an existing claim
-2. Claimant selects "delete" on the UI Dialog options
-3. Claimant Selects "Delete" on additional UI Dialog
-4. Claim is deleted.
+1. Claimant long clicks on an existing claim  
+2. Claimant selects "delete" on the UI Dialog options  
+3. Claimant Selects "Delete" on additional UI Dialog  
+4. Claim is deleted.  
 
 **Exceptions**:  
 1.
