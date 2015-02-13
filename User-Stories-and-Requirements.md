@@ -276,45 +276,75 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 
 
-### Use Case Name
+### F1
 **Participating Actors**: Claimant  
-**Goal**: Add a photo receipt to an editable expense item
+**Goal**: Add a photo receipt to an editable expense item  
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: Claimant is looking at the list of the expense items.    
+**Post-Condition**: A photo is attached to the expense item.  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**:US06.01.01, US06.01.04    
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant clicks on the expense item he wants to add a picture to    
+2. Display shows the expense item information, along with a camera icon  
+3. Claimant clicks on the camera icon  
+4. A camera application opens  
+5. Claimant takes a picture of a receipt  
+6. Display returns to the expense item information where a preview of the image appears adjacent to the camera icon.  
+7. Claimant clicks submit    
 
 **Exceptions**:  
-1. <64K 
+5. File Size is greater than 64KB
+5.1 Image is compressed to less that 64KB
 
-### Use Case Name
+### F2
 **Participating Actors**: Claimant  
-**Goal**: View/edit/delete a receipt  
+**Goal**: View a receipt  
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: Claimant has attached an image to an expense item and is viewing the list of expense items      
+**Post-Condition**: Same as precondition, but claimant has seen the image.   
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**: US.06.02.01    
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant clicks on the expense item he wants to view the receipt of.  
+2. Display shows the expense item details, which includes the icon of the image
+3. Claimant clicks the image
+4. The image grows to the size of the screen
+5. The claimaint clicks the android back button
+6. The display returns to expense item details
+7. Claimant clicks submit
+8. Display returns to list of expense items  
 
-**Exceptions**:  
-1.1  
+
+### F3
+**Participating Actors**: Claimant  
+**Goal**: Delete a receipt  
+**Trigger**:  
+**Pre-condition**: Claimant is viewing expense item details with an attached image.    
+**Post-Condition**: Claimant is viewing expense item details without an attached image.   
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**: US.06.04.01    
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant long clicks the icon of the attached image  
+2. A pop-up dialogue prompts the user if they want to delete the image  
+3. The user clicks yes   
+4. The image and the icon are deleted
+
 
 ### Use Case Name
 **Participating Actors**: Claimant  
@@ -481,5 +511,4 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2. User can choose to be Approver  
 3. Invalid account name  
 3.1 Alert user to try again or create a new account  
-
 
