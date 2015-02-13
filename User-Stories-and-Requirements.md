@@ -38,7 +38,7 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2. Blank Travel Destination
 3. Blank Description
 
-### A3 - Edit expense claim
+### A4 - Edit expense claim
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data   
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
