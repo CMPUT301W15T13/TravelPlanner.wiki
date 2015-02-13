@@ -38,7 +38,7 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2. Blank Travel Destination
 3. Blank Description
 
-### A4 - Edit expense claim
+### A3 - Edit expense claim
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data   
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
@@ -58,7 +58,7 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 1. Claim name is removed (empty)
 2. Claimant enters invalid date (end before start)
 
-###A5 - Delete expense claim  
+###A4 - Delete expense claim  
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data  
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
@@ -78,7 +78,7 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 1.
 
 
-### A6 - Save claim data
+### A5 - Save claim data
 **Participating Actors**: Claimant  
 **Goal**:  Save existing data  
 **Pre-condition**:  Claim has been created beforehand  
