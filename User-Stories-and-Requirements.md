@@ -305,8 +305,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### G2
 **Participating Actors**: Claimant   
-**Goal**: Edit a returned claim
-**Pre-condition**:  has a returned claim
+**Goal**: Edit a returned claim  
+**Pre-condition**:  has a returned claim  
 **Post-Condition**: The returned claim has been modified.  
 **Notes**:  07.03.01  
 
@@ -321,8 +321,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### G3
 **Participating Actors**: Claimant   
-**Goal**: Cannot edit a approved claim
-**Pre-condition**:  has an approved claim
+**Goal**: Cannot edit a approved claim  
+**Pre-condition**:  has an approved claim  
 **Post-Condition**:As is.  
 **Notes**:  07.04.01  
 **Open Issues**:  
@@ -333,29 +333,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
   
-### Use Case Name
-**Participating Actors**: Claimant   
-**Goal**: View a returned or approved claim  
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
 
-**Basic Flow**:  
-1.  
-2.  
-
-**Exceptions**:  
-1.1    
 
 ### H1
 **Participating Actors**: Approver  
-**Goal**: View details of a submitted claim
+**Goal**: View details of a submitted claim  
 **Pre-condition**: Approver is looking at a list of all submitted claims.    
 **Post-Condition**: Approver has seen the details of the claim and has returned to the list view.   
 **Notes**:US08.03.01    
@@ -388,7 +370,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Participating Actors**: Approver   
 **Goal**: Approve a submitted claim  
 **Pre-condition**:Approver is looking at the list of all submitted claims    
-**Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted 
+**Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted  
 **Notes**: US08.08.01    
 
 **Basic Flow**:  
@@ -439,16 +421,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
 
-### Use Case Name: J1 - Login
-**Participating Actors**: User  
+### Use Case Name: J1 - Login  
+**Participating Actors**: User   
 **Goal**: Log in  
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Pre-condition**: Phone is on.    
+**Post-Condition**: User has logged in to a specific account.   
 **Notes**:  
 **Open Issues**:  
 
@@ -464,14 +441,14 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3.1 Alert user to try again or create a new account  
 
 ### Use Case Name: J2 - Offline Usage
-**Participating Actors**: User  
-**Goal**: Access app offline
-**Trigger**: User accesses the app without internet connectivity.
-**Pre-condition**:  -
-**Post-Condition**: Actions such as editing and adding claims update automatically with internet restoration
-**Qualities**:  Enables the app to be used in any environment.
-**Constraints**: No internet activity
-**Notes**: US09.01.01 
+**Participating Actors**: User   
+**Goal**: Access app offline  
+**Trigger**: User accesses the app without internet connectivity.  
+**Pre-condition**:  -  
+**Post-Condition**: Actions such as editing and adding claims update automatically with internet restoration  
+**Qualities**:  Enables the app to be used in any environment.  
+**Constraints**: No internet activity  
+**Notes**: US09.01.01   
 
 **Basic Flow**:  
 1. User opens the app  
