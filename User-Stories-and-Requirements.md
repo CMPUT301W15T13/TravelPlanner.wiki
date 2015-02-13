@@ -39,6 +39,8 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2. Blank Travel Destination
 3. Blank Description
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
+
 ### A4 - Edit expense claim
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data   
@@ -59,6 +61,8 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 1. Claim name is removed (empty)
 2. Claimant enters invalid date (end before start)
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
+
 ###A4 - Delete expense claim  
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data  
@@ -78,6 +82,8 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 **Exceptions**:  
 1.
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
+
 
 ### A5 - Save claim data
 **Participating Actors**: Claimant  
@@ -93,6 +99,8 @@ As a claimant, I want entered information to be remembered, so that I do not los
 
 **Exceptions**:  
 1. IO exceptions
+
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
 
 ### B1 - List all expenses and show select attributes  
