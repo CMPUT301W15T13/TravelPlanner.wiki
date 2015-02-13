@@ -183,6 +183,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 6. All fields are not filled in  
 6.1 Visually Prompt the user to fill them in  
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
+
 ### D2
 **Participating Actors**: Claimant  
 **Goal**: Flag an expense item for incompleteness  
@@ -192,7 +194,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1. Claimant long clicks an expense item    
-2. Claimant clicks the flag indicator    
+2. Claimant clicks the flag indicator  
+
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)  
 
 ### D3
 **Participating Actors**: Claimant  
@@ -207,6 +211,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Claimant clicks submit  
 4. Claimant is returned to the list of expense items    
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
+
 ### D4
 **Participating Actors**: Claimant  
 **Goal**: Delete an expense item   
@@ -219,6 +225,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2. Claimant clicks delete 
 3. Claimant is returned to the list of expense items  
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
 
 
 ### F1
