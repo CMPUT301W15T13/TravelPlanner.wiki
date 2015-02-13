@@ -330,7 +330,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Approved" for editing  
 2.  Claimant is denied permission to edit the claim 
-  
+
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
   
 ### Use Case Name
 **Participating Actors**: Claimant   
@@ -351,8 +352,6 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Exceptions**:  
 1.1    
-
-[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
 
 ### H1
 **Participating Actors**: Approver  
