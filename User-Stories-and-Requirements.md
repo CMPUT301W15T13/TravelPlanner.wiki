@@ -356,7 +356,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Constraints**:  Internet connectivity  
 **Includes**:  
 **Extends**:  
-**Notes**:  07.01.01
+**Notes**:  07.01.01  
 **Open Issues**:  
 
 **Basic Flow**:  
