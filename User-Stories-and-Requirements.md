@@ -365,8 +365,28 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3.  User is no longer able to edit the claim  
 
 **Exceptions**:  
-1. Incompleteness indicator
+1. Incompleteness indicator 
 
+### Use Case Name - 07.03.01
+**Participating Actors**: Claimant   
+**Goal**: Edit a returned claim
+**Trigger**:  
+**Pre-condition**:  has a returned claim
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  07.03.01
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  Claimant selects a claim with status "Returned" for editing  
+2.  Claimant edits parameters in the claim  
+  
+**Exceptions**:  
+2.1 Claimant is not able to change the name (?)     
+  
 ### Use Case Name
 **Participating Actors**: Claimant   
 **Goal**: View a returned or approved claim  
