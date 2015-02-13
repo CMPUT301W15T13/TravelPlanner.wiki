@@ -18,6 +18,7 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2.  Claimant does not enter a claim name  
 2.1  Visual display reminding the user to fill in the field  
 
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
 ### A2 - Record travel destinations
 **Participating Actors**: Claimant  
