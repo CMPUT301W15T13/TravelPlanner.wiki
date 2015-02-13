@@ -350,18 +350,19 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Participating Actors**: Claimant  
 **Goal**: Submit a claim for approval  
 **Trigger**:  
-**Pre-condition**:  
+**Pre-condition**:  Claimant has a claim that can be submitted
 **Post-Condition**: 
 **Qualities**:  
-**Constraints**:  
+**Constraints**:  Internet connectivity
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**:  07.01.01
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1.  User selects a claim
+2.  User hits submit
+3.  User is no longer able to edit the claim
 
 **Exceptions**:  
 1. Incompleteness indicator
