@@ -5,7 +5,7 @@
 **Goal**:Create an expense claim  
 **Trigger**: 
 **Pre-condition**:  
-**Post-Condition**: 
+**Post-Condition**: Empty claim made with unfinished flag
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
@@ -28,7 +28,7 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Participating Actors**: Claimant
 **Goal**:  Recording 
 **Trigger**:  
-**Pre-condition**:  
+**Pre-condition**:  Claim exists/Creating a claim
 **Post-Condition**: 
 **Qualities**:  
 **Constraints**:  
@@ -48,6 +48,29 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2. Blank Travel Destination
 3. Blank Description
 
+### Use Case Name: A4 - Edit expense claim
+**Participating Actors**: Claimant
+**Goal**:  Modifying existing data
+**Trigger**:  
+**Pre-condition**:  Claim has been created beforehand
+**Post-Condition**: Claim has been modified and saved
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**: US01.03.01
+As a claimant, I want to view an expense claim and its details.
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant long clicks on an existing claim
+2. Claimant selects "edit" on the UI Dialog options
+3. Claimant edits the claim
+4. Claimant presses "edit claim" button.
+
+**Exceptions**:  
+1. Claim name is removed (empty)
+2. Claimant enters invalid date (end before start)
 
 ### Use Case Name: A
 **Participating Actors**: Claimant
