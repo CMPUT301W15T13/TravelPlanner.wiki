@@ -10,6 +10,6 @@
 |[Link](http://www.imore.com/best-expense-tracking-and-reporting-apps-iphone-concur-expensify-mileage-log-and-more)|
 
 
-|The following Links to articles contain information about travel planners|
+|     The following Links to articles contain information about travel planners     |
 |---|
 |[Link](http://business.financialpost.com/2013/01/21/travel-for-business-heres-how-to-deduct-your-travel-expenses-and-save-money/)|
