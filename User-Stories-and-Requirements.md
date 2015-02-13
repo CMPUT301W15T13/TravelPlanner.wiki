@@ -154,20 +154,20 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Open Issues**:  
 
 **Basic Flow**:   
-1. User logs in
-2. User is taken to viewlist activity
-7. Claims are automatically sorted by date
+1. User logs in  
+2. User is taken to viewlist activity  
+7. Claims are automatically sorted by date  
 
 **Exceptions**:  
 1. There is no claim in claim menu
 
 
-### Use Case Name
+### C1
 **Participating Actors**: Claimant  
 **Goal**: Adding or editing a tag to a claim   
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: Claimant has access to an editable claim  
+**Post-Condition**: The claim has one or more new tag(s) added 
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
@@ -192,46 +192,89 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. There is no claim on claim menu  
 
 
-### Use Case Name
+### D1
 **Participating Actors**: Claimant  
 **Goal**: Create an expense item for a claim   
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: A claimant is accessing a claim which is editable  
+**Post-Condition**: The claim has the newly added expense item  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**: US04.01.01  
 **Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant opens the app  
 2. Claimant logs in  
 3. Claimant click on claim menu  
+4. Claimant clicks the Add Expense Item button  
+5. Claimant fills in the details of the expense item  
+6. Claimant clicks submit  
 
 **Exceptions**:  
-1.1  
+6. All fields are not filled in  
+6.1 Visually Prompt the user to fill them in  
 
-### Use Case Name
+### D2
 **Participating Actors**: Claimant  
-**Goal**: Edit or delete an expense item (note part of editing will be viewing) 
+**Goal**: Flag an expense item for incompleteness  
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**: Claimant is viewing the list of expense items  
+**Post-Condition**: The expense item modified has a flag indicator denoting incompletenss  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**: US04.04.01  
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Claimant long clicks an expense item    
+2. Claimant clicks the flag indicator    
 
 **Exceptions**:  
 1.1  
+
+### D3
+**Participating Actors**: Claimant  
+**Goal**: Edit an expense item 
+**Trigger**:  
+**Pre-condition**: Claimant is viewing the list of expense items    
+**Post-Condition**: The expense item will have it's details modified   
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**: US04.06.01    
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant clicks on the expense item he wants to modify    
+2. Claimant changes the fields he wishes to modify  
+3. Claimant clicks submit  
+4. Claimant is returned to the list of expense items    
+
+### D4
+**Participating Actors**: Claimant  
+**Goal**: Delete an expense item 
+**Trigger**:  
+**Pre-condition**: Claimant is viewing the list of expense items    
+**Post-Condition**: The expense item will no longer exist     
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**: US04.07.01    
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant long-clicks on the expense item he wants to modify    
+2. Claimant clicks delete 
+3. Claimant is returned to the list of expense items  
+
+
 
 ### Use Case Name
 **Participating Actors**: Claimant  
