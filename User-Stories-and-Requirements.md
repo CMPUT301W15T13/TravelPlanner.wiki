@@ -15,8 +15,8 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 3.  Submit the claim  
 
 **Exceptions**:  
-1.  Claimant does not enter a claim name  
-1.1  Visual display reminding the user to fill in the field  
+3.1  Claimant does not enter a claim name  
+3.1.1  Visual display reminding the user to fill in the field  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -35,12 +35,12 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 4. Claimant presses Add button
 
 **Exceptions**:  
-1. Duplicate entry  
-1.1  Claimant is shown a popup message that states they are trying to add a duplicate destination  
-2. Blank Travel Destination  
-2.1  Claimant is shown a popup message that tells them that a field is not entered  
-3. Blank Description  
-3.1  Claimant is shown a popup message that tells them that a field is not entered  
+4.1 Duplicate entry  
+4.1.1  Claimant is shown a popup message that states they are trying to add a duplicate destination  
+4.2  Blank Travel Destination  
+4.2.1  Claimant is shown a popup message that tells them that a field is not entered  
+4.3  Blank Description  
+4.3.1  Claimant is shown a popup message that tells them that a field is not entered  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -61,10 +61,10 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 4. Claimant presses "edit claim" button.
 
 **Exceptions**:  
-1. Claim name is removed (empty)  
-1.1  Claimant is prompted with a message which tells them that they have not entered a name  
-2. Claimant enters invalid date (end before start)  
-2.1  Claimant is prompted with a message that informs them that the dates entered are invalid  
+2.1  Claim name is removed (empty)  
+2.1.1  Claimant is prompted with a message which tells them that they have not entered a name  
+2.2  Claimant enters invalid date (end before start)  
+2.2.1  Claimant is prompted with a message that informs them that the dates entered are invalid  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -85,7 +85,7 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 4. Claim is deleted.  
 
 **Exceptions**:  
-1.
+
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -128,7 +128,8 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 3. Each existing claim shows required information
 
 **Exceptions**:  
-1. No claims exist
+2.1  No claims exist  
+2.1.1  User will be displayed an empty list  
 
 ### B2 - Sort claims by date of travel
 **Participating Actors**:  Claimant/Approver/SysAdmin(?)  
@@ -142,10 +143,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Basic Flow**:   
 1. User logs in  
 2. User is taken to viewlist activity  
-7. Claims are automatically sorted by date  
+3. Claims are automatically sorted by date  
 
 **Exceptions**:  
-1. There is no claim in claim menu
+3.1 There is no claim in claim menu  
+3.1.1  Nothing will be sorted  
 
 
 ### C1
@@ -168,8 +170,10 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 
 **Exceptions**:  
-2. Claimant logs in with invalid credentials  
-4. There is no claim on claim menu  
+2.1  Claimant logs in with invalid credentials  
+2.1.1  User will be prompted with a message and returned to the login screen   
+4.1  There is no claim on claim menu  
+4.1.1  User displayed an empty list
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTagsTest.java)
 
@@ -189,8 +193,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 6. Claimant clicks submit  
 
 **Exceptions**:  
-6. All fields are not filled in  
-6.1 Visually Prompt the user to fill them in  
+6.1  All fields are not filled in  
+6.1.1  Visually Prompt the user to fill them in  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
 
@@ -255,8 +259,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 7. Claimant clicks submit    
 
 **Exceptions**:  
-5. File Size is greater than 64KB
-5.1 Image is compressed to less that 64KB
+5.1  File Size is greater than 64KB
+5.1.1  Image is compressed to less that 64KB
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
@@ -307,7 +311,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3.  User is no longer able to edit the claim  
 
 **Exceptions**:  
-1. Incompleteness indicator 
+2.1  Incompleteness indicator  
+2.1.1  User submit function diabled    
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
 
@@ -323,7 +328,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2.  Claimant edits parameters in the claim  
   
 **Exceptions**:  
-2.1 Claimant is not able to change the name (?)    
+2.1  Claimant is not able to change the name (?)  
+2.1.1  Claimant informed about inability to change name  
   
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
 
@@ -445,8 +451,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Exceptions**:  
 2. User can choose to be Approver  
-3. Invalid account name  
-3.1 Alert user to try again or create a new account  
+3.1 Invalid account name  
+3.1.1  Alert user to try again or create a new account  
 
 ### Use Case Name: J2 - Offline Usage
 **Participating Actors**: User   
@@ -465,6 +471,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. Display account specific home screen
 
 **Exceptions**:  
-3.1 No offline accounts available  
-3.2 Allow user to create a temporary offline account  
-3.3 Allow user to create a file that can be imported to his online account later
+3.1  No offline accounts available  
+3.1.1  User is informed via prompt and app switches to offline mode  
+3.1.2  Allow user to create a temporary offline account  
+3.1.3  Allow user to create a file that can be imported to his online account later
