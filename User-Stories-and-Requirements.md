@@ -467,68 +467,64 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. Display returns to the list of submitted claims but does not include the returned claim.   
 
 
-
-### Use Case Name
+### H3
 **Participating Actors**: Approver   
 **Goal**: Approve a submitted claim  
 **Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
+**Pre-condition**:Approver is looking at the list of all submitted claims    
+**Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted 
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  
+**Notes**: US08.08.01    
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Approver clicks on the claim he wants to approve   
+2. Approver clicks on the Approve button
+3. Approver is visually alerted that he has approved the claim  
+4. Display returns to the list of submitted claims but does not include the approved claim.   
 
-**Exceptions**:  
-1.1  
 
-
-### Use Case Name
+### H4
 **Participating Actors**: Approver   
 **Goal**: Comment a submitted claim    
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
+**Pre-condition**: Approver is viewing the list of submitted claims.    
+**Post-Condition**: Approver has attached comments to a claim and is back to the view of submitted claims.   
+**Notes**: US08.06.01  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Approver clicks on the claim he wants to add a comment for.   
+2. Display changes to show the details of the selected claim.  
+3. Approver clicks the Add Comment button.  
+4. A dialogue opens up prompting the approver to add a comment.  
+5. Approver types in the comment.
+6. Approver clicks the submit button on the dialogue.
+7. Approver can add as many comments as he wants: return to 3.  
+8. Comment has been added to the display.
+9. Approver clicks the submit button.
+10. Display returns to the claim list screen.  
 
-**Exceptions**:  
-1.1  
 
-
-### Use Case Name
+### H5
 **Participating Actors**: Approver    
 **Goal**: View the receipt of a submitted claim    
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
+**Pre-condition**: Approver is looking at the list of all submitted claims.    
+**Post-Condition**: Approver has seen the receipt and has returned to the claim list.   
+**Notes**:US08.05.01  
 
 **Basic Flow**:  
-1.  
-2.  
+1. Approver clicks on the claim he wants to view the receipt for.   
+2. Display changes to show the claim details.  
+3. Approver clicks on the icon of the image.  
+4. The image grows to the size of the screen.
+5. Approver clicks the back button.  
+6. Image shrinks back to the icon size.  
+7. Approver clicks submit or back.  
+8. Display returns to the list of claim items.  
 
-**Exceptions**:  
-1.1  
+
 
 ### Use Case Name: J1 - Login
 **Participating Actors**: User  
