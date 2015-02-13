@@ -3,13 +3,8 @@
 ### A1 - Add Claim
 **Participating Actors**: Claimant  
 **Goal**:Create an expense claim  
-**Trigger**:  
 **Pre-condition**: Claimant is logged in   
 **Post-Condition**: Empty claim made with unfinished flag  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US01.01.01  
 As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
 **Open Issues**:  
@@ -26,14 +21,9 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 
 ### A2 - Record travel destinations
 **Participating Actors**: Claimant  
-**Goal**:  Recording  
-**Trigger**:  
+**Goal**:  Recording   
 **Pre-condition**:  Claim exists/Creating a claim  
 **Post-Condition**: The existing claim has  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 **Open Issues**:  
 
@@ -50,14 +40,10 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 
 ### A4 - Edit expense claim
 **Participating Actors**: Claimant  
-**Goal**:  Modifying existing data  
-**Trigger**:   
+**Goal**:  Modifying existing data   
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
 **Post-Condition**: Claim has been modified and saved  
-**Qualities**:  
 **Constraints**:  Claim his not been approved or submitted  
-**Includes**:  
-**Extends**:  
 **Notes**: US01.04.01  
 As a claimant, I want to edit an expense claim while changes are allowed.  
 **Open Issues**:  
@@ -75,13 +61,9 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 ###A5 - Delete expense claim  
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data  
-**Trigger**:  
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
-**Post-Condition**: Claim has been deleted  
-**Qualities**:  
+**Post-Condition**: Claim has been deleted   
 **Constraints**:  Claim is not approved or submitted  
-**Includes**:  
-**Extends**:  
 **Notes**: US01.05.01  
 As a claimant, I want to delete an expense claim while changes are allowed.  
 **Open Issues**:  
@@ -99,13 +81,8 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 ### A6 - Save claim data
 **Participating Actors**: Claimant  
 **Goal**:  Save existing data  
-**Trigger**:  
 **Pre-condition**:  Claim has been created beforehand  
 **Post-Condition**: Claim is saved  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US01.06.01  
 As a claimant, I want entered information to be remembered, so that I do not lose data  
 **Open Issues**:  
@@ -123,10 +100,7 @@ As a claimant, I want entered information to be remembered, so that I do not los
 **Trigger**:  On activity start  
 **Pre-condition**:  Claims exist  
 **Post-Condition**: Claim is shown in the ViewList  
-**Qualities**:  
 **Constraints**: at least 1 claim has to exist  
-**Includes**:  
-**Extends**:  
 **Notes**: US02.01.01  
 As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.  
 **Open Issues**:   
@@ -142,13 +116,8 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 ### B2 - Sort claims by date of travel
 **Participating Actors**:  Claimant/Approver/SysAdmin(?)  
 **Goal**: Sort the claims by tag or date  
-**Trigger**:  
 **Pre-condition**: Claims exists  
 **Post-Condition**: Claims are sorted  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**:  US02.02.01  
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.  
 **Open Issues**:  
@@ -164,16 +133,10 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### C1
 **Participating Actors**: Claimant  
-**Goal**: Adding or editing a tag to a claim   
-**Trigger**:  
+**Goal**: Adding or editing a tag to a claim    
 **Pre-condition**: Claimant has access to an editable claim  
 **Post-Condition**: The claim has one or more new tag(s) added 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
+**Notes**:US03.01.01    
 
 **Basic Flow**:  
 1. Claimant opens the app  
@@ -195,15 +158,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### D1
 **Participating Actors**: Claimant  
 **Goal**: Create an expense item for a claim   
-**Trigger**:  
 **Pre-condition**: A claimant is accessing a claim which is editable  
-**Post-Condition**: The claim has the newly added expense item  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Post-Condition**: The claim has the newly added expense item   
 **Notes**: US04.01.01  
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant opens the app  
@@ -220,35 +177,20 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### D2
 **Participating Actors**: Claimant  
 **Goal**: Flag an expense item for incompleteness  
-**Trigger**:  
 **Pre-condition**: Claimant is viewing the list of expense items  
 **Post-Condition**: The expense item modified has a flag indicator denoting incompletenss  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US04.04.01  
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant long clicks an expense item    
 2. Claimant clicks the flag indicator    
 
-**Exceptions**:  
-1.1  
-
 ### D3
 **Participating Actors**: Claimant  
 **Goal**: Edit an expense item  
-**Trigger**:  
 **Pre-condition**: Claimant is viewing the list of expense items    
 **Post-Condition**: The expense item will have it's details modified   
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US04.06.01, US04.05.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to modify    
@@ -258,16 +200,10 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### D4
 **Participating Actors**: Claimant  
-**Goal**: Delete an expense item  
-**Trigger**:  
+**Goal**: Delete an expense item   
 **Pre-condition**: Claimant is viewing the list of expense items    
 **Post-Condition**: The expense item will no longer exist     
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US04.07.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant long-clicks on the expense item he wants to modify    
@@ -279,15 +215,10 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### F1
 **Participating Actors**: Claimant  
 **Goal**: Add a photo receipt to an editable expense item  
-**Trigger**:  
 **Pre-condition**: Claimant is looking at the list of the expense items.    
-**Post-Condition**: A photo is attached to the expense item.  
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Post-Condition**: A photo is attached to the expense item.   
 **Notes**:US06.01.01, US06.01.04    
-**Open Issues**:  
+
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to add a picture to    
@@ -305,15 +236,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### F2
 **Participating Actors**: Claimant  
 **Goal**: View a receipt  
-**Trigger**:  
 **Pre-condition**: Claimant has attached an image to an expense item and is viewing the list of expense items      
 **Post-Condition**: Same as precondition, but claimant has seen the image.   
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US.06.02.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to view the receipt of.  
@@ -329,15 +254,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### F3
 **Participating Actors**: Claimant  
 **Goal**: Delete a receipt  
-**Trigger**:  
 **Pre-condition**: Claimant is viewing expense item details with an attached image.    
 **Post-Condition**: Claimant is viewing expense item details without an attached image.   
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US.06.04.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Claimant long clicks the icon of the attached image  
@@ -346,18 +265,12 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. The image and the icon are deleted
 
 
-### Need new name (G1?) - 07.01.01
+### G1
 **Participating Actors**: Claimant  
 **Goal**: Submit a claim for approval  
-**Trigger**:  
 **Pre-condition**:  Claimant has a claim that can be submitted  
-**Post-Condition**: 
-**Qualities**:  
 **Constraints**:  Internet connectivity  
-**Includes**:  
-**Extends**:  
 **Notes**:  07.01.01  
-**Open Issues**:  
 
 **Basic Flow**:  
 1.  User selects a claim  
@@ -367,18 +280,12 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 1. Incompleteness indicator 
 
-### Need new name (G2?) - 07.03.01
+### G2
 **Participating Actors**: Claimant   
 **Goal**: Edit a returned claim
-**Trigger**:  
 **Pre-condition**:  has a returned claim
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Post-Condition**: The returned claim has been modified.  
 **Notes**:  07.03.01  
-**Open Issues**:  
 
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Returned" for editing  
@@ -387,24 +294,17 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 2.1 Claimant is not able to change the name (?)    
   
-### Need new name (G3?) - 07.04.01
+### G3
 **Participating Actors**: Claimant   
 **Goal**: Cannot edit a approved claim
-**Trigger**:  
 **Pre-condition**:  has an approved claim
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Post-Condition**:As is.  
 **Notes**:  07.04.01  
 **Open Issues**:  
 
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Approved" for editing  
 2.  Claimant is denied permission to edit the claim 
-  
-**Exceptions**:  
   
   
 ### Use Case Name
@@ -430,13 +330,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### H1
 **Participating Actors**: Approver  
 **Goal**: View details of a submitted claim
-**Trigger**:  
 **Pre-condition**: Approver is looking at a list of all submitted claims.    
-**Post-Condition**: Approver has seen the details of the claim and has returned to the list view. 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
+**Post-Condition**: Approver has seen the details of the claim and has returned to the list view.   
 **Notes**:US08.03.01    
 **Open Issues**:  
 
@@ -450,15 +345,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### H2
 **Participating Actors**:Approver    
 **Goal**: Return an expense claim  
-**Trigger**:  
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has returned the claim and can no longer see it in the list of all submitted claims.   
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US08.07.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to return   
@@ -470,15 +359,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### H3
 **Participating Actors**: Approver   
 **Goal**: Approve a submitted claim  
-**Trigger**:  
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
 **Notes**: US08.08.01    
-**Open Issues**:  
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to approve   
