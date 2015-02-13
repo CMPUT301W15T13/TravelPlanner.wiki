@@ -10,7 +10,7 @@
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  US01.01.01
+**Notes**: US01.01.01
 **Open Issues**:  
 
 **Basic Flow**:  
