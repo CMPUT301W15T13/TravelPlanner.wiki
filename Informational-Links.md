@@ -5,6 +5,10 @@
 |http://www.silverwaresoftware.com/XpenseTracker.html|
 |https://www.smartreceipts.co/|
 
+|The following contains a list of several apps being compared, Good for interface ideas|
+|---|
+|http://www.imore.com/best-expense-tracking-and-reporting-apps-iphone-concur-expensify-mileage-log-and-more|
+
 
 |The following Links to articles contain information about travel planners|
 |---|
