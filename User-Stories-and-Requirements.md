@@ -346,7 +346,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. The image and the icon are deleted
 
 
-### Use Case Name
+### Need new name (G1?) - 07.01.01
 **Participating Actors**: Claimant  
 **Goal**: Submit a claim for approval  
 **Trigger**:  
@@ -367,7 +367,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 1. Incompleteness indicator 
 
-### Use Case Name - 07.03.01
+### Need new name (G2?) - 07.03.01
 **Participating Actors**: Claimant   
 **Goal**: Edit a returned claim
 **Trigger**:  
@@ -385,7 +385,27 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2.  Claimant edits parameters in the claim  
   
 **Exceptions**:  
-2.1 Claimant is not able to change the name (?)     
+2.1 Claimant is not able to change the name (?)    
+  
+### Need new name (G3?) - 07.04.01
+**Participating Actors**: Claimant   
+**Goal**: Cannot edit a approved claim
+**Trigger**:  
+**Pre-condition**:  has an approved claim
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  07.04.01  
+**Open Issues**:  
+
+**Basic Flow**:  
+1.  Claimant selects a claim with status "Approved" for editing  
+2.  Claimant is denied permission to edit the claim 
+  
+**Exceptions**:  
+  
   
 ### Use Case Name
 **Participating Actors**: Claimant   
