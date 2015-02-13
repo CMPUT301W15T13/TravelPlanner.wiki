@@ -52,14 +52,14 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Participating Actors**: Claimant
 **Goal**:  Modifying existing data
 **Trigger**:  
-**Pre-condition**:  Claim has been created beforehand
+**Pre-condition**:  Claim has been created beforehand, Claims can be viewed
 **Post-Condition**: Claim has been modified and saved
 **Qualities**:  
-**Constraints**:  
+**Constraints**:  Claim his not been approved or submitted
 **Includes**:  
 **Extends**:  
-**Notes**: US01.03.01
-As a claimant, I want to view an expense claim and its details.
+**Notes**: US01.04.01
+As a claimant, I want to edit an expense claim while changes are allowed.
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -72,7 +72,53 @@ As a claimant, I want to view an expense claim and its details.
 1. Claim name is removed (empty)
 2. Claimant enters invalid date (end before start)
 
-### Use Case Name: A
+### Use Case Name: A5 - Delete expense claim
+**Participating Actors**: Claimant
+**Goal**:  Modifying existing data
+**Trigger**:  
+**Pre-condition**:  Claim has been created beforehand, Claims can be viewed
+**Post-Condition**: Claim has been deleted
+**Qualities**:  
+**Constraints**:  Claim is not approved or submitted
+**Includes**:  
+**Extends**:  
+**Notes**: US01.05.01
+As a claimant, I want to delete an expense claim while changes are allowed.
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant long clicks on an existing claim
+2. Claimant selects "delete" on the UI Dialog options
+3. Claimant Selects "Delete" on additional UI Dialog
+4. Claim is deleted.
+
+**Exceptions**:  
+1.
+
+
+### Use Case Name: A6 - Save claim data
+**Participating Actors**: Claimant
+**Goal**:  Save existing data
+**Trigger**:  
+**Pre-condition**:  Claim has been created beforehand
+**Post-Condition**: Claim is saved
+**Qualities**:  
+**Constraints**: 
+**Includes**:  
+**Extends**:  
+**Notes**: US01.06.01
+As a claimant, I want entered information to be remembered, so that I do not lose data
+**Open Issues**:  
+
+**Basic Flow**:  
+1. The claim is saved after every change to a claim (creation, edit, delete, addition of expense)
+
+**Exceptions**:  
+1. IO exceptions
+
+
+
+### Use Case Name: 
 **Participating Actors**: Claimant
 **Goal**:  Editing/Deleting a claim
 **Trigger**:  
