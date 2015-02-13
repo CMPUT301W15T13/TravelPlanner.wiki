@@ -1,6 +1,6 @@
 # Use Cases  
 
-### Use Case Name: A1: Add Claim
+### Use Case Name: A1 - Add Claim
 **Participating Actors**: Claimant  
 **Goal**:Create an expense claim  
 **Trigger**: 
@@ -11,6 +11,7 @@
 **Includes**:  
 **Extends**:  
 **Notes**: US01.01.01
+As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -22,6 +23,30 @@
 2.  Claimant does not enter a claim name  
 2.1  Visual display reminding the user to fill in the field
 
+
+### Use Case Name: A2 - Record travel destinations
+**Participating Actors**: Claimant
+**Goal**:  Recording 
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant makes/edits a claim
+2. Claimant presses on add Travel destination button
+3. Claimant enters travel destination and description
+4. Claimant presses Add button
+
+**Exceptions**:  
+1. Duplicate entry
+2. Blank Travel Destination
+3. Blank Description
 
 
 ### Use Case Name: A
