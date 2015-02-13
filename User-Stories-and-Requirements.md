@@ -350,19 +350,19 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Participating Actors**: Claimant  
 **Goal**: Submit a claim for approval  
 **Trigger**:  
-**Pre-condition**:  Claimant has a claim that can be submitted
+**Pre-condition**:  Claimant has a claim that can be submitted  
 **Post-Condition**: 
 **Qualities**:  
-**Constraints**:  Internet connectivity
+**Constraints**:  Internet connectivity  
 **Includes**:  
 **Extends**:  
 **Notes**:  07.01.01
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  User selects a claim
-2.  User hits submit
-3.  User is no longer able to edit the claim
+1.  User selects a claim  
+2.  User hits submit  
+3.  User is no longer able to edit the claim  
 
 **Exceptions**:  
 1. Incompleteness indicator
@@ -533,6 +533,6 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. Display account specific home screen
 
 **Exceptions**:  
-3.1 No offline accounts available
-3.2 Allow user to create a temporary offline account
+3.1 No offline accounts available  
+3.2 Allow user to create a temporary offline account  
 3.3 Allow user to create a file that can be imported to his online account later
