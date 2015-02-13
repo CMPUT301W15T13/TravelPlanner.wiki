@@ -512,3 +512,26 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Invalid account name  
 3.1 Alert user to try again or create a new account  
 
+### Use Case Name: J1 - Offline Usage
+**Participating Actors**: User  
+**Goal**: Access app offline
+**Trigger**:  
+**Pre-condition**:  
+**Post-Condition**: 
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  
+**Open Issues**:  
+
+**Basic Flow**:  
+1. User opens the app  
+2. Prompt user for account creation or selection  
+3. Select pre-existing account with info saved on the phone
+4. Display account specific home screen
+
+**Exceptions**:  
+3.1 No offline accounts available
+3.2 Allow user to create a temporary offline account
+3.3 Allow user to create a file that can be imported to his online account later
