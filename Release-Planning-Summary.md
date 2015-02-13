@@ -6,7 +6,7 @@ Models code written and tested
 * ExpenseList
 * ExpenseListSingleton
 
-Due Monday, 23 February, 2015
+Due Monday February 23rd, 2015
 
 ## Project Part 4
 The working prototype for project part 4 will contain the following features:
