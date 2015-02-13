@@ -377,7 +377,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  07.03.01
+**Notes**:  07.03.01  
 **Open Issues**:  
 
 **Basic Flow**:  
