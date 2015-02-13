@@ -163,6 +163,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2. Claimant logs in with invalid credentials  
 4. There is no claim on claim menu  
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTagsTest.java)
 
 ### D1
 **Participating Actors**: Claimant  
@@ -248,6 +249,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Exceptions**:  
 5. File Size is greater than 64KB
 5.1 Image is compressed to less that 64KB
+
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
 ### F2
 **Participating Actors**: Claimant  
