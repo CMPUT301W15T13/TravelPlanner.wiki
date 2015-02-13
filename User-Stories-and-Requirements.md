@@ -117,6 +117,51 @@ As a claimant, I want entered information to be remembered, so that I do not los
 1. IO exceptions
 
 
+### Use Case Name: B1 - List all expenses and show select attributes
+**Participating Actors**: Claimant/Approver/SysAdmin(?)
+**Goal**:  Display key claim details
+**Trigger**:  On activity start
+**Pre-condition**:  Claims exist
+**Post-Condition**: Claim is shown in the ViewList
+**Qualities**:  
+**Constraints**: at least 1 claim has to exist
+**Includes**:  
+**Extends**:  
+**Notes**: US02.01.01
+As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
+**Open Issues**:  
+
+**Basic Flow**:  
+1. The user logs in
+2. The user is taken to the claim list activity
+3. Each existing claim shows required information
+
+**Exceptions**:  
+1. No claims exist
+
+### Use Case Name: B2 - Sort claims by date of travel
+**Participating Actors**:  Claimant/Approver/SysAdmin(?)
+**Goal**: Sort the claims by tag or date  
+**Trigger**:  
+**Pre-condition**: Claims exists
+**Post-Condition**: Claims are sorted
+**Qualities**:  
+**Constraints**:  
+**Includes**:  
+**Extends**:  
+**Notes**:  US02.02.01
+As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
+**Open Issues**:  
+
+**Basic Flow**:   
+1. User logs in
+2. User is taken to viewlist activity
+7. Claims are automatically sorted by date
+
+**Exceptions**:  
+1. There is no claim in claim menu
+
+
 
 ### Use Case Name: 
 **Participating Actors**: Claimant
@@ -152,34 +197,7 @@ As a claimant, I want entered information to be remembered, so that I do not los
 
 
 
-### Use Case Name
-**Participating Actors**:  Claimant  
-**Goal**: Sort the claims by tag or date  
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
 
-**Basic Flow**:  
-1. Claimant opens the app  
-2. Claimant logs in  
-3. Claimant click on claim menu  
-4. Claimant click on the left upper corner for the filter/sort menu  
-5. Filter popup window opens for Claimant to decide whether to sort claims by tag or date  
-5.1. Claimant click on tag  
-5.2. Claimant click on date  
-6. Popup window disappears and returns to the claim menu windows  
-7. Claim menu is sorted
-
-**Exceptions**:  
-2. Claimant logs with invalid credentials  
-5. Claimant doesnt click on any of the options on filter/sort menu  
-7. There is no claim in claim menu
 
 ### Use Case Name
 **Participating Actors**: Claimant  
