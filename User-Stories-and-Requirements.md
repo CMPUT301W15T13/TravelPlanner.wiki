@@ -512,7 +512,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. Invalid account name  
 3.1 Alert user to try again or create a new account  
 
-### Use Case Name: J1 - Offline Usage
+### Use Case Name: J2 - Offline Usage
 **Participating Actors**: User  
 **Goal**: Access app offline
 **Trigger**:  
