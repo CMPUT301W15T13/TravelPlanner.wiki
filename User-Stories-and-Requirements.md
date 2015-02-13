@@ -55,10 +55,10 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 **Open Issues**:  
 
 **Basic Flow**:  
-1. Claimant long clicks on an existing claim
-2. Claimant selects "edit" on the UI Dialog options
-3. Claimant edits the claim
-4. Claimant presses "edit claim" button.
+1. Claimant long clicks on an existing claim  
+2. Claimant selects "edit" on the UI Dialog options  
+3. Claimant edits the claim  
+4. Claimant presses "edit claim" button.  
 
 **Exceptions**:  
 2.1  Claim name is removed (empty)  
@@ -222,7 +222,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 1. Claimant clicks on the expense item he wants to modify    
 2. Claimant changes the fields he wishes to modify  
 3. Claimant clicks submit  
-4. Claimant is returned to the list of expense items    
+4. Claimant is returned to the list of expense items  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
 
@@ -235,7 +235,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1. Claimant long-clicks on the expense item he wants to modify    
-2. Claimant clicks delete 
+2. Claimant clicks delete  
 3. Claimant is returned to the list of expense items  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
@@ -259,8 +259,8 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 7. Claimant clicks submit    
 
 **Exceptions**:  
-5.1  File Size is greater than 64KB
-5.1.1  Image is compressed to less that 64KB
+5.1  File Size is greater than 64KB  
+5.1.1  Image is compressed to less that 64KB  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
@@ -273,12 +273,12 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to view the receipt of.  
-2. Display shows the expense item details, which includes the icon of the image
-3. Claimant clicks the image
-4. The image grows to the size of the screen
-5. The claimaint clicks the android back button
-6. The display returns to expense item details
-7. Claimant clicks submit
+2. Display shows the expense item details, which includes the icon of the image  
+3. Claimant clicks the image  
+4. The image grows to the size of the screen  
+5. The claimaint clicks the android back button  
+6. The display returns to expense item details  
+7. Claimant clicks submit  
 8. Display returns to list of expense items  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
@@ -294,7 +294,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 1. Claimant long clicks the icon of the attached image  
 2. A pop-up dialogue prompts the user if they want to delete the image  
 3. The user clicks yes   
-4. The image and the icon are deleted
+4. The image and the icon are deleted  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
@@ -343,7 +343,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Approved" for editing  
-2.  Claimant is denied permission to edit the claim 
+2.  Claimant is denied permission to edit the claim  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
   
@@ -374,7 +374,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to return   
-2. Approver clicks on the Return button
+2. Approver clicks on the Return button  
 3. Approver is visually alerted that he has returned the claim  
 4. Display returns to the list of submitted claims but does not include the returned claim.   
 
@@ -389,7 +389,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to approve   
-2. Approver clicks on the Approve button
+2. Approver clicks on the Approve button  
 3. Approver is visually alerted that he has approved the claim  
 4. Display returns to the list of submitted claims but does not include the approved claim.   
 
@@ -407,11 +407,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 2. Display changes to show the details of the selected claim.  
 3. Approver clicks the Add Comment button.  
 4. A dialogue opens up prompting the approver to add a comment.  
-5. Approver types in the comment.
-6. Approver clicks the submit button on the dialogue.
-7. Approver can add as many comments as he wants: return to 3.  
-8. Comment has been added to the display.
-9. Approver clicks the submit button.
+5. Approver types in the comment.  
+6. Approver clicks the submit button on the dialogue.  
+7. Approver can add as many comments as he wants: return to 3.   
+8. Comment has been added to the display.  
+9. Approver clicks the submit button.  
 10. Display returns to the claim list screen.  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ApproverTests.java)
@@ -427,7 +427,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 1. Approver clicks on the claim he wants to view the receipt for.   
 2. Display changes to show the claim details.  
 3. Approver clicks on the icon of the image.  
-4. The image grows to the size of the screen.
+4. The image grows to the size of the screen.  
 5. Approver clicks the back button.  
 6. Image shrinks back to the icon size.  
 7. Approver clicks submit or back.  
@@ -447,7 +447,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 1. User opens the app  
 2. Prompt user for account creation or selection  
 3. Select pre-existing account  
-4. Display account specific home screen
+4. Display account specific home screen  
 
 **Exceptions**:  
 2. User can choose to be Approver  
@@ -467,11 +467,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Basic Flow**:  
 1. User opens the app  
 2. Prompt user for account creation or selection  
-3. Select pre-existing account with info saved on the phone
-4. Display account specific home screen
+3. Select pre-existing account with info saved on the phone  
+4. Display account specific home screen  
 
 **Exceptions**:  
 3.1  No offline accounts available  
 3.1.1  User is informed via prompt and app switches to offline mode  
 3.1.2  Allow user to create a temporary offline account  
-3.1.3  Allow user to create a file that can be imported to his online account later
+3.1.3  Allow user to create a file that can be imported to his online account later  
