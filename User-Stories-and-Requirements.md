@@ -239,7 +239,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### D3
 **Participating Actors**: Claimant  
-**Goal**: Edit an expense item 
+**Goal**: Edit an expense item  
 **Trigger**:  
 **Pre-condition**: Claimant is viewing the list of expense items    
 **Post-Condition**: The expense item will have it's details modified   
@@ -247,7 +247,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**: US04.06.01    
+**Notes**: US04.06.01, US04.05.01    
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -258,7 +258,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 ### D4
 **Participating Actors**: Claimant  
-**Goal**: Delete an expense item 
+**Goal**: Delete an expense item  
 **Trigger**:  
 **Pre-condition**: Claimant is viewing the list of expense items    
 **Post-Condition**: The expense item will no longer exist     
