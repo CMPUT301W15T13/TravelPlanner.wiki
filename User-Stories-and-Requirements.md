@@ -15,8 +15,8 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 3.  Submit the claim  
 
 **Exceptions**:  
-2.  Claimant does not enter a claim name  
-2.1  Visual display reminding the user to fill in the field  
+1.  Claimant does not enter a claim name  
+1.1  Visual display reminding the user to fill in the field  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -35,9 +35,12 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 4. Claimant presses Add button
 
 **Exceptions**:  
-1. Duplicate entry
-2. Blank Travel Destination
-3. Blank Description
+1. Duplicate entry  
+1.1  Claimant is shown a popup message that states they are trying to add a duplicate destination  
+2. Blank Travel Destination  
+2.1  Claimant is shown a popup message that tells them that a field is not entered  
+3. Blank Description  
+3.1  Claimant is shown a popup message that tells them that a field is not entered  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -58,8 +61,10 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 4. Claimant presses "edit claim" button.
 
 **Exceptions**:  
-1. Claim name is removed (empty)
-2. Claimant enters invalid date (end before start)
+1. Claim name is removed (empty)  
+1.1  Claimant is prompted with a message which tells them that they have not entered a name  
+2. Claimant enters invalid date (end before start)  
+2.1  Claimant is prompted with a message that informs them that the dates entered are invalid  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
@@ -98,7 +103,10 @@ As a claimant, I want entered information to be remembered, so that I do not los
 1. The claim is saved after every change to a claim (creation, edit, delete, addition of expense)
 
 **Exceptions**:  
-1. IO exceptions
+1. SaveException  
+1.1  User is prompted with a message that the app was unable to save a claim to a server  
+1.2  Claim is saved locally  
+1.3  When claim is able to connect to server, claim is saved on the server and user is informed  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
