@@ -468,7 +468,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Goal**: Access app offline
 **Trigger**: User accesses the app without internet connectivity.
 **Pre-condition**:  -
-**Post-Condition**: User can perform action such as editing and adding claims and have them update automatically when internet connectivity is restored.
+**Post-Condition**: Actions such as editing and adding claims update automatically with internet restoration
 **Qualities**:  Enables the app to be used in any environment.
 **Constraints**: No internet activity
 **Notes**: US09.01.01 
