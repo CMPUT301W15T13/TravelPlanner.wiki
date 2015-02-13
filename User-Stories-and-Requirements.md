@@ -269,6 +269,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 7. Claimant clicks submit
 8. Display returns to list of expense items  
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
 ### F3
 **Participating Actors**: Claimant  
@@ -283,6 +284,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 3. The user clicks yes   
 4. The image and the icon are deleted
 
+[JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
 
 ### G1
 **Participating Actors**: Claimant  
