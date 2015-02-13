@@ -1,46 +1,46 @@
 # Use Cases  
 
-### Use Case Name: A1 - Add Claim
+### A1 - Add Claim
 **Participating Actors**: Claimant  
 **Goal**:Create an expense claim  
-**Trigger**: 
-**Pre-condition**:  
-**Post-Condition**: Empty claim made with unfinished flag
+**Trigger**:  
+**Pre-condition**: Claimant is logged in   
+**Post-Condition**: Empty claim made with unfinished flag  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**: US01.01.01
-As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.
+**Notes**: US01.01.01  
+As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
 **Open Issues**:  
 
 **Basic Flow**:  
 1.  Click an "Add Claim" button  
 2.  Input all required field data  
-3.  Submit the claim
+3.  Submit the claim  
 
 **Exceptions**:  
 2.  Claimant does not enter a claim name  
-2.1  Visual display reminding the user to fill in the field
+2.1  Visual display reminding the user to fill in the field  
 
 
-### Use Case Name: A2 - Record travel destinations
-**Participating Actors**: Claimant
-**Goal**:  Recording 
+### A2 - Record travel destinations
+**Participating Actors**: Claimant  
+**Goal**:  Recording  
 **Trigger**:  
-**Pre-condition**:  Claim exists/Creating a claim
-**Post-Condition**: 
+**Pre-condition**:  Claim exists/Creating a claim  
+**Post-Condition**: The existing claim has  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.
+**Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 **Open Issues**:  
 
 **Basic Flow**:  
-1. Claimant makes/edits a claim
-2. Claimant presses on add Travel destination button
-3. Claimant enters travel destination and description
+1. Claimant makes/edits a claim  
+2. Claimant presses on add Travel destination button  
+3. Claimant enters travel destination and description  
 4. Claimant presses Add button
 
 **Exceptions**:  
@@ -48,18 +48,18 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 2. Blank Travel Destination
 3. Blank Description
 
-### Use Case Name: A4 - Edit expense claim
-**Participating Actors**: Claimant
-**Goal**:  Modifying existing data
-**Trigger**:  
-**Pre-condition**:  Claim has been created beforehand, Claims can be viewed
-**Post-Condition**: Claim has been modified and saved
+### A4 - Edit expense claim
+**Participating Actors**: Claimant  
+**Goal**:  Modifying existing data  
+**Trigger**:   
+**Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
+**Post-Condition**: Claim has been modified and saved  
 **Qualities**:  
-**Constraints**:  Claim his not been approved or submitted
+**Constraints**:  Claim his not been approved or submitted  
 **Includes**:  
 **Extends**:  
-**Notes**: US01.04.01
-As a claimant, I want to edit an expense claim while changes are allowed.
+**Notes**: US01.04.01  
+As a claimant, I want to edit an expense claim while changes are allowed.  
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -72,18 +72,18 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 1. Claim name is removed (empty)
 2. Claimant enters invalid date (end before start)
 
-### Use Case Name: A5 - Delete expense claim
-**Participating Actors**: Claimant
-**Goal**:  Modifying existing data
+###A5 - Delete expense claim  
+**Participating Actors**: Claimant  
+**Goal**:  Modifying existing data  
 **Trigger**:  
-**Pre-condition**:  Claim has been created beforehand, Claims can be viewed
-**Post-Condition**: Claim has been deleted
+**Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
+**Post-Condition**: Claim has been deleted  
 **Qualities**:  
-**Constraints**:  Claim is not approved or submitted
+**Constraints**:  Claim is not approved or submitted  
 **Includes**:  
 **Extends**:  
-**Notes**: US01.05.01
-As a claimant, I want to delete an expense claim while changes are allowed.
+**Notes**: US01.05.01  
+As a claimant, I want to delete an expense claim while changes are allowed.  
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -96,18 +96,18 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 1.
 
 
-### Use Case Name: A6 - Save claim data
-**Participating Actors**: Claimant
-**Goal**:  Save existing data
+### A6 - Save claim data
+**Participating Actors**: Claimant  
+**Goal**:  Save existing data  
 **Trigger**:  
-**Pre-condition**:  Claim has been created beforehand
-**Post-Condition**: Claim is saved
+**Pre-condition**:  Claim has been created beforehand  
+**Post-Condition**: Claim is saved  
 **Qualities**:  
-**Constraints**: 
+**Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**: US01.06.01
-As a claimant, I want entered information to be remembered, so that I do not lose data
+**Notes**: US01.06.01  
+As a claimant, I want entered information to be remembered, so that I do not lose data  
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -117,19 +117,19 @@ As a claimant, I want entered information to be remembered, so that I do not los
 1. IO exceptions
 
 
-### Use Case Name: B1 - List all expenses and show select attributes
-**Participating Actors**: Claimant/Approver/SysAdmin(?)
-**Goal**:  Display key claim details
-**Trigger**:  On activity start
-**Pre-condition**:  Claims exist
-**Post-Condition**: Claim is shown in the ViewList
+### B1 - List all expenses and show select attributes  
+**Participating Actors**: Claimant/Approver/SysAdmin(?)  
+**Goal**:  Display key claim details  
+**Trigger**:  On activity start  
+**Pre-condition**:  Claims exist  
+**Post-Condition**: Claim is shown in the ViewList  
 **Qualities**:  
-**Constraints**: at least 1 claim has to exist
+**Constraints**: at least 1 claim has to exist  
 **Includes**:  
 **Extends**:  
-**Notes**: US02.01.01
-As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.
-**Open Issues**:  
+**Notes**: US02.01.01  
+As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.  
+**Open Issues**:   
 
 **Basic Flow**:  
 1. The user logs in
@@ -139,18 +139,18 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 **Exceptions**:  
 1. No claims exist
 
-### Use Case Name: B2 - Sort claims by date of travel
-**Participating Actors**:  Claimant/Approver/SysAdmin(?)
+### B2 - Sort claims by date of travel
+**Participating Actors**:  Claimant/Approver/SysAdmin(?)  
 **Goal**: Sort the claims by tag or date  
 **Trigger**:  
-**Pre-condition**: Claims exists
-**Post-Condition**: Claims are sorted
+**Pre-condition**: Claims exists  
+**Post-Condition**: Claims are sorted  
 **Qualities**:  
 **Constraints**:  
 **Includes**:  
 **Extends**:  
-**Notes**:  US02.02.01
-As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
+**Notes**:  US02.02.01  
+As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.  
 **Open Issues**:  
 
 **Basic Flow**:   
@@ -160,43 +160,6 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Exceptions**:  
 1. There is no claim in claim menu
-
-
-
-### Use Case Name: 
-**Participating Actors**: Claimant
-**Goal**:  Editing/Deleting a claim
-**Trigger**:  
-**Pre-condition**:  
-**Post-Condition**: 
-**Qualities**:  
-**Constraints**:  
-**Includes**:  
-**Extends**:  
-**Notes**:  
-**Open Issues**:  
-
-**Basic Flow**:  
-1. Claimant opens the app  
-2. Claimant logs in  
-3. Claimant click on claim menu  
-4. Claimant Long clicks on the pre-created Claim in claim menu  
-5. Pop up option menu shows on the screen for Claimant to Choose either to Edit or Delete the Claim  
-6. Claimant decides whether to Delete or Edit the Claim  
-7.1.1. Claimant click on Edit, editing claim window opens and Claimant edits the claim  
-7.1.2. Claimant click on ok button to finish editing claim and return to previous claim menu window  
-7.2.1. Claimant click on Delete, the new pop up shows up to verify the user's action  
-7.2.2. Claimant click on ok button to delete the claim  
-7.2.3. The window now returns to the claim menu window after the deletion is complete  
-
-**Exceptions**:  
-2. Claimant login with invalid credentials  
-4. There is no claim in claim menu  
-5. Claimant chooses other options in the pop up option menu  
-7.2.1. Claimant do not verify he's action to delete the claim  
-
-
-
 
 
 ### Use Case Name
