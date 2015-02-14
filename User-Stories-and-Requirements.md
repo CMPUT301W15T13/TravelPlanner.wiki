@@ -10,9 +10,9 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  Click an "Add Claim" button  
+1.  Click an "New Claim" button  
 2.  Input all required field data  
-3.  Submit the claim  
+3.  Submit the claim by clicking on ok button once done  
 
 **Exceptions**:  
 3.1  Claimant does not enter a claim name  
@@ -23,16 +23,16 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 ### A2 - Record travel destinations
 **Participating Actors**: Claimant  
 **Goal**:  Recording   
-**Pre-condition**:  Claim exists/Creating a claim  
+**Pre-condition**:  Claim exists/Creating a claim, and claimant has logged in  
 **Post-Condition**: The existing claim has  
 **Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 **Open Issues**:  
 
 **Basic Flow**:  
-1. Claimant makes/edits a claim  
-2. Claimant presses on add Travel destination button  
-3. Claimant enters travel destination and description  
-4. Claimant presses Add button
+1. Claimant long click on a claim for context menu  
+2. Claimant presses on Edit  
+3. Claimant enters travel destination and description on destination section  
+4. Claimant presses ok button to submit changes  
 
 **Exceptions**:  
 4.1 Duplicate entry  
@@ -123,9 +123,8 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 **Open Issues**:   
 
 **Basic Flow**:  
-1. The user logs in
-2. The user is taken to the claim list activity
-3. Each existing claim shows required information
+1. The claimant logs in  
+2. Claimant long clicks on the claimand click on view from claim context menu  
 
 **Exceptions**:  
 2.1  No claims exist  
@@ -160,7 +159,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Basic Flow**:  
 1. Claimant opens the app  
 2. Claimant logs in  
-3. Claimant click on claim menu  
+3. Claimant is now on claim menu  
 4. Claimant long clicks on claim  
 5. Claimant clicks on Edit option once long click pop up menu is visible  
 6.1. Claimant edits tag  
@@ -187,10 +186,11 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Basic Flow**:  
 1. Claimant opens the app  
 2. Claimant logs in  
-3. Claimant click on claim menu  
+3. Claimant is now on claim menu  
+4. Claimant long click on claim and press edit once claim context menu is visible
 4. Claimant clicks the Add Expense Item button  
 5. Claimant fills in the details of the expense item  
-6. Claimant clicks submit  
+6. Claimant clicks add to submit  
 
 **Exceptions**:  
 6.1  All fields are not filled in  
@@ -201,27 +201,28 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### D2
 **Participating Actors**: Claimant  
 **Goal**: Flag an expense item for incompleteness  
-**Pre-condition**: Claimant is viewing the list of expense items  
+**Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in  
 **Post-Condition**: The expense item modified has a flag indicator denoting incompletenss  
 **Notes**: US04.04.01  
 
 **Basic Flow**:  
-1. Claimant long clicks an expense item    
-2. Claimant clicks the flag indicator  
+1. Claimant clicks on claim  
+2. Claimant long clicks an expense item    
+3. Claimant clicks the flag indicator  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)  
 
 ### D3
 **Participating Actors**: Claimant  
 **Goal**: Edit an expense item  
-**Pre-condition**: Claimant is viewing the list of expense items    
+**Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will have it's details modified   
 **Notes**: US04.06.01, US04.05.01    
 
 **Basic Flow**:  
-1. Claimant clicks on the expense item he wants to modify    
+1. Claimant clicks on the expense item he wants to modify then press edit    
 2. Claimant changes the fields he wishes to modify  
-3. Claimant clicks submit  
+3. Claimant clicks edit to submit  
 4. Claimant is returned to the list of expense items  
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
@@ -229,7 +230,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### D4
 **Participating Actors**: Claimant  
 **Goal**: Delete an expense item   
-**Pre-condition**: Claimant is viewing the list of expense items    
+**Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will no longer exist     
 **Notes**: US04.07.01    
 
@@ -244,7 +245,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 ### F1
 **Participating Actors**: Claimant  
 **Goal**: Add a photo receipt to an editable expense item  
-**Pre-condition**: Claimant is looking at the list of the expense items.    
+**Pre-condition**: Claimant is looking at the list of the expense items after logging in.    
 **Post-Condition**: A photo is attached to the expense item.   
 **Notes**:US06.01.01, US06.01.04    
 
@@ -256,7 +257,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. A camera application opens  
 5. Claimant takes a picture of a receipt  
 6. Display returns to the expense item information where a preview of the image appears adjacent to the camera icon.  
-7. Claimant clicks submit    
+7. Claimant clicks edit to submit    
 
 **Exceptions**:  
 5.1  File Size is greater than 64KB  
@@ -278,7 +279,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 4. The image grows to the size of the screen  
 5. The claimaint clicks the android back button  
 6. The display returns to expense item details  
-7. Claimant clicks submit  
+7. Claimant clicks edit to submit  
 8. Display returns to list of expense items  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseReceiptTest.java)
@@ -306,9 +307,9 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Notes**:  07.01.01  
 
 **Basic Flow**:  
-1.  User selects a claim  
-2.  User hits submit  
-3.  User is no longer able to edit the claim  
+1.  Claimant selects a claim  
+2.  Claimant long click on claim then press submit once claim context menu is visible  
+3.  Claimant returns to the claim menu window and is no longer able to do further edit on that claim
 
 **Exceptions**:  
 2.1  Incompleteness indicator  
@@ -325,11 +326,12 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Returned" for editing  
+2.  Claimant long clicks on claim then press edit once claim context menu is visible  
 2.  Claimant edits parameters in the claim  
   
 **Exceptions**:  
-2.1  Claimant is not able to change the name (?)  
-2.1.1  Claimant informed about inability to change name  
+3.1  Claimant is not able to change the name (?)  
+3.1.1  Claimant informed about inability to change name  
   
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
 
@@ -342,7 +344,7 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Open Issues**:  
 
 **Basic Flow**:  
-1.  Claimant selects a claim with status "Approved" for editing  
+1.  Claimant long clicks on a claim with status "Approved" for editing  
 2.  Claimant is denied permission to edit the claim  
 
 [JUnit Test Code](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseClaimsStatusesTests.java)
