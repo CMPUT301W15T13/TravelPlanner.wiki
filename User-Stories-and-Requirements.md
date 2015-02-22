@@ -207,7 +207,10 @@
 **Goal**: Create an expense item for a claim   
 **Pre-condition**: A claimant is accessing a claim which is editable  
 **Post-Condition**: The claim has the newly added expense item   
-**Notes**: US04.01.01  
+**Notes**:   
++ US04.01.01
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/81  
++ As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.  
 
 **Basic Flow**:  
 1. Claimant opens the app  
@@ -229,7 +232,10 @@
 **Goal**: Flag an expense item for incompleteness  
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in  
 **Post-Condition**: The expense item modified has a flag indicator denoting incompletenss  
-**Notes**: US04.04.01  
+**Notes**:   
++ US04.04.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/84  
++ As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.  
 
 **Basic Flow**:  
 1. Claimant clicks on claim  
@@ -243,7 +249,13 @@
 **Goal**: Edit an expense item  
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will have it's details modified   
-**Notes**: US04.06.01, US04.05.01    
+**Notes**:   
++ US04.06.01
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/85  
++ As a claimant, I want to edit an expense item while changes are allowed.  
++ US04.05.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/59
++ As a claimant, I want to view an expense item and its details.  
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to modify then press edit    
