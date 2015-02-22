@@ -9,6 +9,7 @@
 + US01.01.01: 
 + https://github.com/CMPUT301W15T13/TravelPlanner/issues/48  
 + As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
+
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -270,7 +271,10 @@
 **Goal**: Delete an expense item   
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will no longer exist     
-**Notes**: US04.07.01    
+**Notes**:   
++ US04.07.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/86
++ As a claimant, I want to delete an expense item while changes are allowed.  
 
 **Basic Flow**:  
 1. Claimant long-clicks on the expense item he wants to modify    
@@ -285,7 +289,13 @@
 **Goal**: Add a photo receipt to an editable expense item  
 **Pre-condition**: Claimant is looking at the list of the expense items after logging in.    
 **Post-Condition**: A photo is attached to the expense item.   
-**Notes**:US06.01.01, US06.01.04    
+**Notes**:  
++ US06.01.01
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/61
++ As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost 
++ US06.04.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/64
++ As a sysadmin, I want each receipt image file to be under 65536 bytes in size.  
 
 
 **Basic Flow**:  
@@ -308,7 +318,10 @@
 **Goal**: View a receipt  
 **Pre-condition**: Claimant has attached an image to an expense item and is viewing the list of expense items      
 **Post-Condition**: Same as precondition, but claimant has seen the image.   
-**Notes**: US.06.02.01    
+**Notes**:  
++ US.06.02.01   
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/62
++ As a claimant, I want to view any attached photographic receipt for an expense item.   
 
 **Basic Flow**:  
 1. Claimant clicks on the expense item he wants to view the receipt of.  
@@ -327,7 +340,10 @@
 **Goal**: Delete a receipt  
 **Pre-condition**: Claimant is viewing expense item details with an attached image.    
 **Post-Condition**: Claimant is viewing expense item details without an attached image.   
-**Notes**: US.06.04.01    
+**Notes**: 
++ US.06.03.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/63
++ As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.  
 
 **Basic Flow**:  
 1. Claimant long clicks the icon of the attached image  
@@ -342,7 +358,10 @@
 **Goal**: Submit a claim for approval  
 **Pre-condition**:  Claimant has a claim that can be submitted  
 **Constraints**:  Internet connectivity  
-**Notes**:  07.01.01  
+**Notes**:  
++ 07.01.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/65  
++ As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags).  
 
 **Basic Flow**:  
 1.  Claimant selects a claim  
@@ -360,7 +379,10 @@
 **Goal**: Edit a returned claim  
 **Pre-condition**:  has a returned claim  
 **Post-Condition**: The returned claim has been modified.  
-**Notes**:  07.03.01  
+**Notes**:  
++ 07.03.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/67  
++ As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
 
 **Basic Flow**:  
 1.  Claimant selects a claim with status "Returned" for editing  
@@ -378,7 +400,11 @@
 **Goal**: Cannot edit a approved claim  
 **Pre-condition**:  has an approved claim  
 **Post-Condition**:As is.  
-**Notes**:  07.04.01  
+**Notes**:  
++ 07.04.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/68
++ As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).  
+
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -394,7 +420,11 @@
 **Goal**: View details of a submitted claim  
 **Pre-condition**: Approver is looking at a list of all submitted claims.    
 **Post-Condition**: Approver has seen the details of the claim and has returned to the list view.   
-**Notes**:US08.03.01    
+**Notes**: 
++ US08.03.01   
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/72
++ As an approver, I want to view all the details of a submitted expense claim.  
+ 
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -410,7 +440,10 @@
 **Goal**: Return an expense claim  
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has returned the claim and can no longer see it in the list of all submitted claims.   
-**Notes**: US08.07.01    
+**Notes**: 
++ US08.07.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/78
++ As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.  
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to return   
@@ -425,7 +458,10 @@
 **Goal**: Approve a submitted claim  
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted  
-**Notes**: US08.08.01    
+**Notes**: 
++ US08.08.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/79
++ As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to approve   
@@ -440,7 +476,10 @@
 **Goal**: Comment a submitted claim    
 **Pre-condition**: Approver is viewing the list of submitted claims.    
 **Post-Condition**: Approver has attached comments to a claim and is back to the view of submitted claims.   
-**Notes**: US08.06.01  
+**Notes**: 
++ US08.06.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/77
++ As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.  
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to add a comment for.   
@@ -461,7 +500,10 @@
 **Goal**: View the receipt of a submitted claim    
 **Pre-condition**: Approver is looking at the list of all submitted claims.    
 **Post-Condition**: Approver has seen the receipt and has returned to the claim list.   
-**Notes**:US08.05.01  
+**Notes**:  
++ US08.05.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/74
++ As an approver, I want to view any attached photographic receipt for an expense item.  
 
 **Basic Flow**:  
 1. Approver clicks on the claim he wants to view the receipt for.   
@@ -502,7 +544,10 @@
 **Post-Condition**: Actions such as editing and adding claims update automatically with internet restoration  
 **Qualities**:  Enables the app to be used in any environment.  
 **Constraints**: No internet activity  
-**Notes**: US09.01.01   
+**Notes**: 
++ US09.01.01   
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/75
++ As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
 
 **Basic Flow**:  
 1. User opens the app  
