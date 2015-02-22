@@ -44,7 +44,7 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
-### A4 - Edit expense claim
+### A3 - Edit expense claim
 **Participating Actors**: Claimant  
 **Goal**:  Modifying existing data   
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
