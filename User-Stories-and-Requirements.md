@@ -60,6 +60,7 @@
 + US01.04.01  
 + https://github.com/CMPUT301W15T13/TravelPlanner/issues/51
 + As a claimant, I want to edit an expense claim while changes are allowed.  
+
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -86,6 +87,7 @@
 + US01.05.01  
 + https://github.com/CMPUT301W15T13/TravelPlanner/issues/52
 +As a claimant, I want to delete an expense claim while changes are allowed.  
+
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -105,8 +107,11 @@
 **Goal**:  Save existing data  
 **Pre-condition**:  Claim has been created beforehand  
 **Post-Condition**: Claim is saved  
-**Notes**: US01.06.01  
-As a claimant, I want entered information to be remembered, so that I do not lose data  
+**Notes**: 
++ US01.06.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/53
++ As a claimant, I want entered information to be remembered, so that I do not lose data  
+
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -131,8 +136,11 @@ As a claimant, I want entered information to be remembered, so that I do not los
 **Pre-condition**:  Claims exist  
 **Post-Condition**: Claim is shown in the ViewList  
 **Constraints**: at least 1 claim has to exist  
-**Notes**: US02.01.01  
-As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.  
+**Notes**: 
++ US02.01.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/54
++ As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.  
+
 **Open Issues**:   
 
 **Basic Flow**:  
@@ -148,8 +156,10 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 **Goal**: Sort the claims by tag or date  
 **Pre-condition**: Claims exists  
 **Post-Condition**: Claims are sorted  
-**Notes**:  US02.02.01  
-As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.  
+**Notes**:  
++ US02.02.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/55
++ As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.  
 **Open Issues**:  
 
 **Basic Flow**:   
@@ -167,7 +177,10 @@ As a claimant, I want the list of expense claims to be sorted by starting date o
 **Goal**: Adding or editing a tag to a claim    
 **Pre-condition**: Claimant has access to an editable claim  
 **Post-Condition**: The claim has one or more new tag(s) added 
-**Notes**:US03.01.01    
+**Notes**:  
++ US03.01.01    
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/56
++ As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.  
 
 **Basic Flow**:  
 1. Claimant opens the app  
