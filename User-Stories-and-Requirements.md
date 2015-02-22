@@ -100,7 +100,10 @@ As a claimant, I want entered information to be remembered, so that I do not los
 **Open Issues**:  
 
 **Basic Flow**:  
-1. The claim is saved after every change to a claim (creation, edit, delete, addition of expense)
+1. Claimant Creates, edits, delete claims  
+2. The system saves change to a claim after creation, edit, delete of claims  
+3. Claimant Creates, edits, delete expense items  
+4. The system saves change to a claim after creation, edit, delete of expense items    
 
 **Exceptions**:  
 1. SaveException  
