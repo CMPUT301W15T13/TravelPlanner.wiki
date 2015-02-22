@@ -8,6 +8,7 @@ and did not check to make sure that everything was completed. Missing Use cases 
  * Tests are supposed to be per Use Case, but they are labeled per user story. Unfortunately, I think this is my fault as I asked you to link the user stories from the tests (So no marks off). Some tests are per use case, so that's good..
  * Since the user stories are all in your issue tracker, it would be cool if you could link to them from the use cases wiki page.
  * Please use assertEquals("x and y", x, y) instead of assertTrue("x and y", x == y) In general, use the most specific assert you can, because this will give you the most useful error messages when your test fails. Plus it is a bit more self-documenting
+ * User stories are all labeled "Testing" which is a bit weird, since I would expect the user stories tickets to be closed when the user story is implemented.
 
 ### bad
 
@@ -22,7 +23,6 @@ and did not check to make sure that everything was completed. Missing Use cases 
 
  * Use Cases are numbered
  * User stories are in the issue tracker
- * User stories are all labeled "Testing" which is a bit weird, since I would expect the user stories tickets to be closed when the user story is implemented.
  * exceptions/alternate flow are present where they should be
  * use cases are well-written and easy to follow
 
