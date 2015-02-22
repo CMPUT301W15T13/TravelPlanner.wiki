@@ -25,8 +25,8 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Goal**:  Recording   
 **Pre-condition**:  Claim exists/Creating a claim, and claimant has logged in  
 **Post-Condition**: The existing claim has  
-**Related Cases*:  +US01.02.01: https://github.com/CMPUT301W15T13/TravelPlanner/issues/49  
-+As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
+**Related Cases*:  + US01.02.01: https://github.com/CMPUT301W15T13/TravelPlanner/issues/49  
++ As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 **Open Issues**:  
 
 **Basic Flow**:  
