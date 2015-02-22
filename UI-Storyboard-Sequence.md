@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/docs/Layout%20and%20Storyboard%20-%20Firefox%20compatible/text7144.png)
+![](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/docs/Layout%20and%20Storyboard%20-%20Firefox%20compatible/Sequence.png)
