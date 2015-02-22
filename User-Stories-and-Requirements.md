@@ -5,8 +5,10 @@
 **Goal**:Create an expense claim  
 **Pre-condition**: Claimant is logged in   
 **Post-Condition**: Empty claim made with unfinished flag  
-**Related Cases**: US01.01.01: https://github.com/CMPUT301W15T13/TravelPlanner/issues/48  
-As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
+**Related Cases**: 
++ US01.01.01: 
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/48  
++ As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -54,8 +56,10 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
 **Post-Condition**: Claim has been modified and saved  
 **Constraints**:  Claim his not been approved or submitted  
-**Notes**: US01.04.01  
-As a claimant, I want to edit an expense claim while changes are allowed.  
+**Notes**: 
++ US01.04.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/51
++ As a claimant, I want to edit an expense claim while changes are allowed.  
 **Open Issues**:  
 
 **Basic Flow**:  
@@ -78,8 +82,10 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 **Pre-condition**:  Claim has been created beforehand, Claims can be viewed  
 **Post-Condition**: Claim has been deleted   
 **Constraints**:  Claim is not approved or submitted  
-**Notes**: US01.05.01  
-As a claimant, I want to delete an expense claim while changes are allowed.  
+**Notes**: 
++ US01.05.01  
++ https://github.com/CMPUT301W15T13/TravelPlanner/issues/52
++As a claimant, I want to delete an expense claim while changes are allowed.  
 **Open Issues**:  
 
 **Basic Flow**:  
