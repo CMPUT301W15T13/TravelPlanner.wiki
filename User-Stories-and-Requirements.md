@@ -5,7 +5,7 @@
 **Goal**:Create an expense claim  
 **Pre-condition**: Claimant is logged in   
 **Post-Condition**: Empty claim made with unfinished flag  
-**Notes**: US01.01.01  
+**Related Cases**: US01.01.01: https://github.com/CMPUT301W15T13/TravelPlanner/issues/48  
 As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
 **Open Issues**:  
 
@@ -25,7 +25,8 @@ As a claimant, I want make an expense claim that records my name, a starting dat
 **Goal**:  Recording   
 **Pre-condition**:  Claim exists/Creating a claim, and claimant has logged in  
 **Post-Condition**: The existing claim has  
-**Notes**:  US01.02.01 - As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
+**Related Cases*:  +US01.02.01: https://github.com/CMPUT301W15T13/TravelPlanner/issues/49  
++As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 **Open Issues**:  
 
 **Basic Flow**:  
