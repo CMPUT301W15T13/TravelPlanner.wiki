@@ -178,8 +178,9 @@
 **Goal**: Adding or editing a tag to a claim    
 **Pre-condition**: Claimant has access to an editable claim  
 **Post-Condition**: The claim has one or more new tag(s) added 
-**Notes**:  
-+ US03.01.01    
+**Notes**:   
++ US03.01.01  
++ US03.02.01      
 + https://github.com/CMPUT301W15T13/TravelPlanner/issues/56
 + As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.  
 
