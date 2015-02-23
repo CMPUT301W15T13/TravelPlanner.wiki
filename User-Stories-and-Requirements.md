@@ -82,8 +82,7 @@
 **Post-Condition**: Claim has been deleted   
 **Constraints**:  Claim is not approved or submitted  
 **Notes**: 
-+ [US01.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/52)
-+As a claimant, I want to delete an expense claim while changes are allowed.  
++ [US01.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/52)  
 
 **Open Issues**:  
 
@@ -152,8 +151,7 @@
 **Pre-condition**: Claims exists  
 **Post-Condition**: Claims are sorted  
 **Notes**:  
-+ US02.02.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/55
++ [US02.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/55)
 + As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.  
 **Open Issues**:  
 
@@ -173,9 +171,7 @@
 **Pre-condition**: Claimant has access to an editable claim  
 **Post-Condition**: The claim has one or more new tag(s) added 
 **Notes**:   
-+ US03.01.01  
-+ US03.02.01      
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/56
++ [US03.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/56)
 + As a claimant, I want to give an expense claim one zero or more alphanumeric tags, so that claims can be organized by me into groups.  
 
 **Basic Flow**:  
