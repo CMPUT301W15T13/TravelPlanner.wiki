@@ -6,8 +6,7 @@
 **Pre-condition**: Claimant is logged in   
 **Post-Condition**: Empty claim made with unfinished flag  
 **Related Cases**: 
-+ US01.01.01: 
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/48  
++ [US01.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/48)  
 + As a claimant, I want make an expense claim that records my name, a starting date of travel, and an ending date of travel.  
 
 **Open Issues**:  
