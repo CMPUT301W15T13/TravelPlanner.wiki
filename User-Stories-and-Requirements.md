@@ -83,6 +83,7 @@
 **Constraints**:  Claim is not approved or submitted  
 **Notes**: 
 + [US01.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/52)  
++ As a claimant, I want to delete an expense claim while changes are allowed.
 
 **Open Issues**:  
 
@@ -200,8 +201,7 @@
 **Pre-condition**: A claimant is accessing a claim which is editable  
 **Post-Condition**: The claim has the newly added expense item   
 **Notes**:   
-+ US04.01.01
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/81  
++ [US04.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/81)  
 + As a claimant, I want to make one or more expense items for an expense claim, each of which has a date the expense was incurred, a category, a textual description, amount spent, and unit of currency.  
 
 **Basic Flow**:  
@@ -225,8 +225,7 @@
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in  
 **Post-Condition**: The expense item modified has a flag indicator denoting incompletenss  
 **Notes**:   
-+ US04.04.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/84  
++ [US04.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/84)  
 + As a claimant, I want to manually flag an expense item with an incompleteness indicator, even if all item fields have values, so that I am reminded that the item needs further editing.  
 
 **Basic Flow**:  
@@ -242,11 +241,9 @@
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will have it's details modified   
 **Notes**:   
-+ US04.06.01
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/85  
++ [US04.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/85)  
 + As a claimant, I want to edit an expense item while changes are allowed.  
-+ US04.05.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/59
++ [US04.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/59)
 + As a claimant, I want to view an expense item and its details.  
 
 **Basic Flow**:  
@@ -263,8 +260,7 @@
 **Pre-condition**: Claimant is viewing the list of expense items, claimant is logged in    
 **Post-Condition**: The expense item will no longer exist     
 **Notes**:   
-+ US04.07.01    
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/86
++ [US04.07.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/86)
 + As a claimant, I want to delete an expense item while changes are allowed.  
 
 **Basic Flow**:  
@@ -281,11 +277,9 @@
 **Pre-condition**: Claimant is looking at the list of the expense items after logging in.    
 **Post-Condition**: A photo is attached to the expense item.   
 **Notes**:  
-+ US06.01.01
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/61
++ [US06.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/61)
 + As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost 
-+ US06.04.01    
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/64
++ (US06.04.01)[https://github.com/CMPUT301W15T13/TravelPlanner/issues/64]
 + As a sysadmin, I want each receipt image file to be under 65536 bytes in size.  
 
 
@@ -310,8 +304,7 @@
 **Pre-condition**: Claimant has attached an image to an expense item and is viewing the list of expense items      
 **Post-Condition**: Same as precondition, but claimant has seen the image.   
 **Notes**:  
-+ US.06.02.01   
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/62
++ [US.06.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/62)
 + As a claimant, I want to view any attached photographic receipt for an expense item.   
 
 **Basic Flow**:  
@@ -332,8 +325,7 @@
 **Pre-condition**: Claimant is viewing expense item details with an attached image.    
 **Post-Condition**: Claimant is viewing expense item details without an attached image.   
 **Notes**: 
-+ US.06.03.01    
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/63
++ [US.06.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/63)
 + As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.  
 
 **Basic Flow**:  
