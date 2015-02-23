@@ -28,8 +28,7 @@
 **Pre-condition**:  Claim exists/Creating a claim, and claimant has logged in  
 **Post-Condition**: The existing claim has  
 **Related Cases**:  
-+ US01.02.01: 
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/49  
++ [US01.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/49)  
 + As a claimant, I want an expense claim to record one or more destinations of travel and an associated reason for travel to each destination.  
 
 **Open Issues**:  
@@ -57,8 +56,7 @@
 **Post-Condition**: Claim has been modified and saved  
 **Constraints**:  Claim his not been approved or submitted  
 **Notes**: 
-+ US01.04.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/51
++ [US01.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/51)
 + As a claimant, I want to edit an expense claim while changes are allowed.  
 
 **Open Issues**:  
@@ -84,8 +82,7 @@
 **Post-Condition**: Claim has been deleted   
 **Constraints**:  Claim is not approved or submitted  
 **Notes**: 
-+ US01.05.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/52
++ [US01.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/52)
 +As a claimant, I want to delete an expense claim while changes are allowed.  
 
 **Open Issues**:  
@@ -108,8 +105,7 @@
 **Pre-condition**:  Claim has been created beforehand  
 **Post-Condition**: Claim is saved  
 **Notes**: 
-+ US01.06.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/53
++ [US01.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/53)
 + As a claimant, I want entered information to be remembered, so that I do not lose data  
 
 **Open Issues**:  
@@ -137,8 +133,7 @@
 **Post-Condition**: Claim is shown in the ViewList  
 **Constraints**: at least 1 claim has to exist  
 **Notes**: 
-+ US02.01.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/54
++ [US02.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/54)
 + As a claimant, I want to list all my expense claims, showing for each claim: the starting date of travel, the destination(s) of travel, the claim status, tags, and total currency amounts.  
 
 **Open Issues**:   
