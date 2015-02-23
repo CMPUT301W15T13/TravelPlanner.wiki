@@ -279,7 +279,7 @@
 **Notes**:  
 + [US06.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/61)
 + As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost 
-+ (US06.04.01)[https://github.com/CMPUT301W15T13/TravelPlanner/issues/64]
++ [US06.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/64)
 + As a sysadmin, I want each receipt image file to be under 65536 bytes in size.  
 
 
@@ -342,8 +342,7 @@
 **Pre-condition**:  Claimant has a claim that can be submitted  
 **Constraints**:  Internet connectivity  
 **Notes**:  
-+ 07.01.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/65  
++ [07.01.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/65) 
 + As a claimant, I want to submit an expense claim for approval, denoting the claim status as submitted, with no further changes allowed by me to the claim information (except the tags).  
 
 **Basic Flow**:  
@@ -363,8 +362,7 @@
 **Pre-condition**:  has a returned claim  
 **Post-Condition**: The returned claim has been modified.  
 **Notes**:  
-+ 07.03.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/67  
++ [07.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/67)
 + As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
 
 **Basic Flow**:  
@@ -384,8 +382,7 @@
 **Pre-condition**:  has an approved claim  
 **Post-Condition**:As is.  
 **Notes**:  
-+ 07.04.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/68
++ [07.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/68)
 + As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).  
 
 **Open Issues**:  
@@ -404,8 +401,7 @@
 **Pre-condition**: Approver is looking at a list of all submitted claims.    
 **Post-Condition**: Approver has seen the details of the claim and has returned to the list view.   
 **Notes**: 
-+ US08.03.01   
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/72
++ [US08.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/72)
 + As an approver, I want to view all the details of a submitted expense claim.  
  
 **Open Issues**:  
@@ -424,8 +420,7 @@
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has returned the claim and can no longer see it in the list of all submitted claims.   
 **Notes**: 
-+ US08.07.01    
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/78
++ [US08.07.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/78)
 + As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.  
 
 **Basic Flow**:  
@@ -442,8 +437,7 @@
 **Pre-condition**:Approver is looking at the list of all submitted claims    
 **Post-Condition**: Approver has approved the claim and can no longer see it in the list of all submitted  
 **Notes**: 
-+ US08.08.01    
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/79
++ [US08.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/79)
 + As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
 
 **Basic Flow**:  
@@ -460,8 +454,7 @@
 **Pre-condition**: Approver is viewing the list of submitted claims.    
 **Post-Condition**: Approver has attached comments to a claim and is back to the view of submitted claims.   
 **Notes**: 
-+ US08.06.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/77
++ [US08.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/77)
 + As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.  
 
 **Basic Flow**:  
@@ -484,8 +477,7 @@
 **Pre-condition**: Approver is looking at the list of all submitted claims.    
 **Post-Condition**: Approver has seen the receipt and has returned to the claim list.   
 **Notes**:  
-+ US08.05.01  
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/74
++ [US08.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/74)
 + As an approver, I want to view any attached photographic receipt for an expense item.  
 
 **Basic Flow**:  
@@ -528,8 +520,7 @@
 **Qualities**:  Enables the app to be used in any environment.  
 **Constraints**: No internet activity  
 **Notes**: 
-+ US09.01.01   
-+ https://github.com/CMPUT301W15T13/TravelPlanner/issues/75
++ [US09.01.01 ](https://github.com/CMPUT301W15T13/TravelPlanner/issues/75)
 + As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
 
 **Basic Flow**:  
