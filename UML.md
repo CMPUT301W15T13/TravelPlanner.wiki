@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/UML/UML.png)
