@@ -2,7 +2,7 @@
 
 ### A1 - Add Claim
 **Participating Actors**: Claimant  
-**Goal**:Create an expense claim  
+**Goal**: Create an expense claim  
 **Pre-condition**: Claimant is logged in   
 **Post-Condition**: Empty claim made with unfinished flag  
 **Related Cases**: 
