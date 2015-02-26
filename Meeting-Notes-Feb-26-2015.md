@@ -1,7 +1,7 @@
 Matt : Away for Track presumably
       NOTE: Bad bad bad, in the future we should tell Alex if we are going to be away  
   
-Meeting: Friday at 12 in general area in CS will be moving to an open lab
+**Meeting: Friday at 12 in general area in CS will be moving to an open lab**
   
 Standup
 
