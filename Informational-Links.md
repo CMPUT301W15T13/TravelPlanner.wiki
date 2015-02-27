@@ -8,6 +8,8 @@
 |[Concur](https://itunes.apple.com/ca/app/concur-travel-receipts-expense/id335023774?mt=8)|
 |[Mileage-Log](https://itunes.apple.com/ca/app/mileage-log+/id723129092?mt=8)|
 |[Shoeboxed](https://itunes.apple.com/us/app/shoeboxed-receipt-mileage/id322143854?mt=8)|
+|[UUID wiki](http://en.wikipedia.org/wiki/Universally_unique_identifier)|
+|[UUID java platform](http://docs.oracle.com/javase/7/docs/api/java/util/UUID.html)|
 
 
 |The following Links to articles contain potentially helpful information about travel planners|
