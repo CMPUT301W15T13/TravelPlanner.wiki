@@ -8,3 +8,5 @@ Remember to copy and paste licence on making a new file/class.
 Figure out how we plan to sort out JSON/Whatever for local persistance as well as how to save info to server
 
 Start knocking out issues and check rubric
+
+May come in to work together on off time 
