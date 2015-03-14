@@ -1,1 +1,1 @@
-[Google Java Style](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html)
+For this project we chose to adhere to the Google Java Style convention, found [here](https://google-styleguide.googlecode.com/svn/trunk/javaguide.html)
