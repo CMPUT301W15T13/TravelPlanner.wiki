@@ -11,7 +11,8 @@ Accessing a font via user "droid kid" on [Stackoverflow](http://stackoverflow.co
 Passing values between fragments from user "Shiv" on [Stackoverflow](http://stackoverflow.com/questions/16036572/how-to-pass-values-between-fragments/16036693#16036693) on March 15 2015
 [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/ExpenseActivity.java)
 
-Resizing a drawable from unknown User on [Stackoverflow](http://stackoverflow.com/questions/7021578/resize-drawable-in-android) on March 14 2015
+Resizing a drawable from unknown user on [Stackoverflow](http://stackoverflow.com/questions/7021578/resize-drawable-in-android) on March 14 2015
+
 [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/PrimitivePhotoActivity.java)
 
 
