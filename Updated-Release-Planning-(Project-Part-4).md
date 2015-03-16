@@ -16,7 +16,7 @@
 | A Claimant experiences minimal required navigation while entering an expense item| [US04.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/87) |
 | A Claimant can filter Claims by Tags | [US03.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/58) |
 |As a group, decide what our new requirement cluster will be| [issue](https://github.com/CMPUT301W15T13/TravelPlanner/issues/165)|
-| The approver sees submitted cliams sorted by Date | [US08.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/71)|
+| The approver sees submitted claims sorted by Date | [US08.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/71)|
 
 
 |Done by Tuesday March 31st, 2015 :|
