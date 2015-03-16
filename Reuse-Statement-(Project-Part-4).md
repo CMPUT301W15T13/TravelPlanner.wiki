@@ -40,9 +40,3 @@ Custom dialogs made with reference to [this](http://developer.android.com/guide/
 Adding a date to an editText inspired by user "Md. Monsur Hossain Tonr" on [Stackoverflow](http://stackoverflow.com/a/18834843) on March 16 2015
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ExpenseManagerFragment.java)
-
-
-
-
-
-
