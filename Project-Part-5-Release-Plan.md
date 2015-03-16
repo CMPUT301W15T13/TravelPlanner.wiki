@@ -2,6 +2,7 @@
 
 [See Project Part 5 for related issues](https://github.com/CMPUT301W15T13/TravelPlanner/milestones
 /Project%20Part%205)
+
 [Initial release planning](https://github.com/CMPUT301W15T13/TravelPlanner/wiki/Initial-Release-Planning) for perspective
 
 **Milestones:**
