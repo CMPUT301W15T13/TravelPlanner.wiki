@@ -7,7 +7,7 @@
 
 **Milestones:**
 
-|Done by Tuesday March 24th, 2015|
+|Done by Tuesday March 24th, 2015 :|
 |---|
 
 | Description | Link |   
@@ -19,7 +19,7 @@
 | The approver sees submitted cliams sorted by Date | [US08.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/71)|
 
 
-|Done by Tuesday March 31st, 2015|
+|Done by Tuesday March 31st, 2015 :|
 |---|
 
 | Description | Link |   
@@ -37,7 +37,7 @@
 |An Approver cannot return or approve it's own submitted claims | [US08.09.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/80)|
 |An Approver can add a comment to a submitted claim | [US08.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/77)|
 
-|Done by Tuesday April 7th, 2015|
+|Done by Tuesday April 7th, 2015 :|
 |---|
 
 | Description | Link |   
