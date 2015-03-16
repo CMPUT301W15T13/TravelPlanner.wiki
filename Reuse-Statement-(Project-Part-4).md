@@ -19,6 +19,18 @@ Custom ListView adapter inspiration taken from user "Rakhita" on [Stackoverflow]
 
 [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/ClaimAdapter.java)
 
+[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/ExpenseAdapter.java)
+
+Inspiration came fro the Cmput 301 Labs at the university of Alberta [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/SaveItem.java) and [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/PrimitivePhotoActivity.java)
+
+OnClick Listener imlpementation inspired by [this](http://martin.cubeactive.com/android-onclicklitener-tutorial) tutorial on March 15 2015
+
+[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ClaimChoiceDialog.java)
+
+Datepickers made with reference to user "Android_coder" on [Stackoverflow](http://stackoverflow.com/questions/14933330/datepicker-how-to-popup-datepicker-when-click-on-edittext) March 06 2015
+
+[Code Instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ClaimManagerFragment.java)
+
 
 
 
