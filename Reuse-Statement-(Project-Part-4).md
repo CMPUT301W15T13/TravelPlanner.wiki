@@ -1,4 +1,4 @@
-**The following links are references to sources we used to implement our application**
+###The following links are references to sources we used to implement our application###
 
 Inspiration for ActionBar taken from User "SiKni8" on [Stackoverflow](http://stackoverflow.com/questions/19545370/android-how-to-hide-actionbar-on-certain-activities) on March 06 2015
 
