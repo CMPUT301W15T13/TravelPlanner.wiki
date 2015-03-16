@@ -32,8 +32,7 @@
 | A submitted claim which is approved has a status of approved and cannot be edited|[US07.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/68)|
 | A claimant can see the name of the approver and any of their comments | [US07.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/69)|
 |Approver can view attached Photographic receipts|[US08.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/74)|
-|Approver can approve a claim, set their name as approver | [US08.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/79)|
-|An Approver can return a claim, set their name as approver | [US08.07.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/78)|
+|Tags managed | [US03.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/57)|
 |An Approver cannot return or approve it's own submitted claims | [US08.09.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/80)|
 |An Approver can add a comment to a submitted claim | [US08.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/77)|
 
