@@ -22,7 +22,7 @@ Custom ListView adapter inspiration taken from user "Rakhita" on [Stackoverflow]
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/ClaimAdapter.java)
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/ExpenseAdapter.java)
 
-Inspiration came fro the Cmput 301 Labs at the university of Alberta [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/SaveItem.java) and [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/PrimitivePhotoActivity.java)
+Inspiration for photos came from the Cmput 301 Labs at the university of Alberta [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Controllers/SaveItem.java) and [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/PrimitivePhotoActivity.java)
 
 OnClick Listener imlpementation inspired by [this](http://martin.cubeactive.com/android-onclicklitener-tutorial) tutorial on March 15 2015
 
