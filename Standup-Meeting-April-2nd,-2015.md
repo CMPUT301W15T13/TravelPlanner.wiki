@@ -1,6 +1,6 @@
 ***Alex***
 
--done: gave feedback, came in and talked/helped us, that is all.
+- done: gave feedback, came in and talked/helped us, that is all.
 -to do: go over feedback wit us, be available. Please email sooner.Can potentially come in person, with enough warning.
 -Blockers: none.
 
