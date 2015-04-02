@@ -22,7 +22,7 @@
 - to do: finish that, and everything else.
 - blockers: project due on saturday, affects time before then, will be working on the weekend.
 
---> Alex says to meet up if possible
+***Alex says to meet up if possible***
 
 ***James***
 
