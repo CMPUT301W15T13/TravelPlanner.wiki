@@ -1,35 +1,40 @@
 ***Alex***
 
-done: gave feedback, came in and talked/helped us, that is all.
-to do: go over feedback wit us, be available. Please email sooner.Can potentially come in person, with enough warning.
-Blockers: none.
+-done: gave feedback, came in and talked/helped us, that is all.
+-to do: go over feedback wit us, be available. Please email sooner.Can potentially come in person, with enough warning.
+-Blockers: none.
 
 ***Ben***
-done: Tags, edit, add, remove them.
-todo: filtering tags, and whatever else needs to be done/da rest
-Blocker: persistance/bugs -- should be good though.
+
+-done: Tags, edit, add, remove them.
+-todo: filtering tags, and whatever else needs to be done/da rest
+-Blocker: persistance/bugs -- should be good though.
 
 ***Matt***
-done: refactoring, fragment managing moved. Started looking at warnings, has a handle on it. Alex says to delete now.
-to do: more refactoring/tests/incompleteness indicator/maybe geolocation.
-blockers: none.
+
+-done: refactoring, fragment managing moved. Started looking at warnings, has a handle on it. Alex says to delete now.
+-to do: more refactoring/tests/incompleteness indicator/maybe geolocation.
+-blockers: none.
 
 ***Josh***
-done: approver comments - going through code and trying to refactor and comment it.
-to do: finish that, and everything else.
-blockers: project due on saturday, affects time before then, will be working on the weekend.
+
+-done: approver comments - going through code and trying to refactor and comment it.
+-to do: finish that, and everything else.
+-blockers: project due on saturday, affects time before then, will be working on the weekend.
 
 --> Alex says to meet up if possible
 
 ***James***
-done: played around with saving expense items -- alex says to look at the Json file. Added todos to where we save expenses.
-to do: focusing on the camera, doubling back through code refactoring and commenting. Will be going through everything starting with what he has done.
-blockers: none now, apart from file IO.
+
+-done: played around with saving expense items -- alex says to look at the Json file. Added todos to where we save expenses.
+-to do: focusing on the camera, doubling back through code refactoring and commenting. Will be going through everything starting with what he has done.
+-blockers: none now, apart from file IO.
 
 ***Edwin***
-done: worked more on persistance, it's buggy, but making progress. 
-to do: intends to get most of that fixed by tomorrow.
-blockers: hard to navigate through files.
+
+-done: worked more on persistance, it's buggy, but making progress. 
+-to do: intends to get most of that fixed by tomorrow.
+-blockers: hard to navigate through files.
 
 ***Alex Feedback Discussion***
 - was just a quick glance
