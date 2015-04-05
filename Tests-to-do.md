@@ -1,6 +1,6 @@
-|Tests not yet covered|
+###Tests not yet covered###
 
-**partly done**
+**note: partly done**
 - US01.03.01
 - US01.07.01 added 2015-03-23
 - US02.01.01
