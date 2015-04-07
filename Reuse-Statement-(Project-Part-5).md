@@ -15,7 +15,7 @@ Passing values between fragments from user "Shiv" on [Stackoverflow](http://stac
 
 Resizing a drawable from unknown user on [Stackoverflow](http://stackoverflow.com/questions/7021578/resize-drawable-in-android) on March 14 2015
 
-- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/PrimitivePhotoActivity.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Activities/ReceiptPhotoActivity.java)
 
 Custom ListView adapter inspiration taken from user "Rakhita" on [Stackoverflow](http://stackoverflow.com/questions/8166497/custom-adapter-for-list-view) and from [this](http://www.ezzylearning.com/tutorial/customizing-android-listview-items-with-custom-arrayadapter) tutorial on Jan 24th 2015
 
