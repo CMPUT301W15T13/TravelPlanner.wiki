@@ -193,6 +193,28 @@
 3.1 There is no claim in claim menu  
 3.1.1  Nothing will be sorted  
 
+### B3 - Expense claims colour coded regarding geolocation
+**Participating Actors**:  Claimant
+**Goal**: Expense claims are colour coded by the distance of its first destination to my home location 
+**Pre-condition**: Claims exists  
+**Post-Condition**: Caims are colour coded 
+**Notes**:  
++ [US02.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/180)
++ As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel. 
+**Open Issues**:  
+
+**Basic Flow**:   
+1. User logs in  
+2. User sets home geolocation (see related Use case)
+3. User creates a claim with attached geolocation 
+4. System automatically colour codes the claim 
+
+**Exceptions**:  
+3.1 HomeGeolocationNotSet 
+3.1.1 no colour coding will happen
+
+[Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java) 
+
 
 ### C1
 **Participating Actors**: Claimant  
@@ -298,6 +320,30 @@
 
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
 
+### D5
+**Participating Actors**: Claimant  
+**Goal**: Attach geolocation to expense item 
+**Pre-condition**: Claimant has made an editable claim    
+**Post-Condition**: the same claim will have an expense Item with attached geolocation   
+**Notes**:   
++ [US04.09.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/182)
++ As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.
+
+**Basic Flow**:  
+1. Claimant long-clicks on the expense item he wants to modify    
+2. Claimant clicks "add expense item"
+3. Claimant can select an icon to add location
+4. system prompts for method
+5. claimant follows steps and finishes
+6. System creates Expense item with geolocation
+
+**Exceptions**:  
+1.1  Claimant inputs invaid co-ordinates 
+1.1.1 User will be prompted with a message
+1.1.2 No geolocation is added
+1.1.3 User given option to re enter, or choose from map
+
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ExpenseItemOverallTest.java)
 
 ### F1
 **Participating Actors**: Claimant  
