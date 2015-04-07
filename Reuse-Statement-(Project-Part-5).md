@@ -32,6 +32,7 @@ OnClick Listener imlpementation inspired by [this](http://martin.cubeactive.com/
 Datepickers made with reference to user "Android_coder" on [Stackoverflow](http://stackoverflow.com/questions/14933330/datepicker-how-to-popup-datepicker-when-click-on-edittext) on March 06 2015
 
 - [Code Instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ClaimManagerFragment.java)
+- [Code Instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ExpenseManagerFragment.java)
 
 Custom dialogs made with reference to [this](http://developer.android.com/guide/topics/ui/dialogs.html) android guide on March 6 2015
 
@@ -44,3 +45,7 @@ Adding a date to an editText inspired by user "Md. Monsur Hossain Tonr" on [Stac
 Appending a newline to an TextView inspired by user "Maximus" on [Stackoverflow](http://stackoverflow.com/questions/6158123/java-android-appending-a-newline-using-textview) on March 20 2015
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ClaimDetailViewerFragment.java)
+
+Listview as a popup based on user "karan singh rajpoot" on [Stackoverflow](http://stackoverflow.com/questions/15762905/how-to-display-list-view-in-alert-dialog-in-android)
+
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ManageTagsFragment.java)
