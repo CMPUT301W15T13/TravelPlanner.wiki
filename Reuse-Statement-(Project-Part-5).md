@@ -49,3 +49,8 @@ Appending a newline to an TextView inspired by user "Maximus" on [Stackoverflow]
 Listview as a popup based on user "karan singh rajpoot" on [Stackoverflow](http://stackoverflow.com/questions/15762905/how-to-display-list-view-in-alert-dialog-in-android)
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Fragments/ManageTagsFragment.java)
+
+Formatting numbers inspired by user "Tony Ennis" on [Stackoverflow](http://stackoverflow.com/questions/3973763/format-double-to-2-decimal-places-with-leading-0s/3973886#3973886)
+
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Models/ExpenseItem.java)
+
