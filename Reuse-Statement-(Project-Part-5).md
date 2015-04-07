@@ -67,8 +67,8 @@ Dialog Fragment help came from [this](http://developer.android.com/guide/topics/
 
 MultiChoice Dialog based on [This](http://www.101apps.co.za/articles/making-a-list-coding-multiple-choice-list-dialogs.html) tutorial on April 2nd 2015
 
-[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/FilterFragmentDialog.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/FilterFragmentDialog.java)
 
 Debugging maps with help from user "Jasa" on [Stackoverflow](http://stackoverflow.com/questions/17533619/null-pointer-on-inflated-view-when-loading-for-the-second-time-a-google-map-frag) on April 6th 2015
 
-[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/MapSearchAlertDialog.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/MapSearchAlertDialog.java)
