@@ -125,6 +125,34 @@
 [JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/ClaimTest.java)
 
 
+### A6 - Attach geoloaction to a destination
+**Participating Actors**: Claimant  
+**Goal**:  Save existing data  
+**Pre-condition**:  claimant must log in, 
+**Post-Condition**: Map in saved
+**Notes**: 
++ [US01.07.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/181)
++ As a claimant, I want to attach a geolocation to a destination.
+
+**Open Issues**:  
+
+**Basic Flow**:  
+1. Claimant opens create claim dialog
+2. The option to add a destination/reason for travel is presented 
+3. Claimant selects icon to attach destination
+4. The system prompts for how (via co-ordinates or map)
+5. The claimant selects method and inputs data
+6. The claimant fills in the rest of the claim fields and finishes    
+
+**Exceptions**:  
+1. LocationException
+1.1 Upon invalid co-ordinates, user is prompted with an error message  
+1.2 No geolocation is attached
+1.3 User may try again
+
+[JUnit Test Code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
+
+
 ### B1 - List all expenses and show select attributes  
 **Participating Actors**: Claimant/Approver/SysAdmin(?)  
 **Goal**:  Display key claim details  
