@@ -62,6 +62,8 @@ Dialog Fragment help came from [this](http://developer.android.com/guide/topics/
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/DestinationDialogFragment.java)
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/EditTagFragment.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/TagChoiceFragment.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/TagDialogFragment.java)
 
 MultiChoice Dialog based on [This](http://www.101apps.co.za/articles/making-a-list-coding-multiple-choice-list-dialogs.html) tutorial on April 2nd 2015
 
