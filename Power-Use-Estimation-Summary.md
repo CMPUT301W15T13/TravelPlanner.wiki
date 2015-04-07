@@ -4,7 +4,8 @@ We decided to run the Green Advisor tool to compare our application at at two ma
 
 Here are the branches compared:
 
-*ac9dad120eaf227f53cbc14801fc9bf85c9e8774* and 
+*ac9dad120eaf227f53cbc14801fc9bf85c9e8774* 
+and 
 *1a2481c30a0b185c41b9aa8dafc297f80432e127*
 
 The output showed a significant difference in the number of calls after persistance/data storage was added.
