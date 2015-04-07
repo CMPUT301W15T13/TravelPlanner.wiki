@@ -57,3 +57,16 @@ Formatting numbers inspired by user "Tony Ennis" on [Stackoverflow](http://stack
 On click listeners facilitated via [this](http://martin.cubeactive.com/android-onclicklitener-tutorial/) tutorial on March 15 2015
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/ClaimantChoiceDialogFragment.java)
+
+Dialog Fragment help came from [this](http://developer.android.com/guide/topics/ui/dialogs.html) tutorial on March 6th 2015
+
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/DestinationDialogFragment.java)
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/EditTagFragment.java)
+
+MultiChoice Dialog based on [This](http://www.101apps.co.za/articles/making-a-list-coding-multiple-choice-list-dialogs.html) tutorial on April 2nd 2015
+
+[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/FilterFragmentDialog.java)
+
+Debugging maps with help from user on (Stackoverflow)[http://stackoverflow.com/questions/17533619/null-pointer-on-inflated-view-when-loading-for-the-second-time-a-google-map-frag] on April 6th 2015
+
+[Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/MapSearchAlertDialog.java)
