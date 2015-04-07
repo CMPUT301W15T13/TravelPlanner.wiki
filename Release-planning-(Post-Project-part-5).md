@@ -16,3 +16,4 @@
 |Research more effective network storage| [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/216)|
 |Add a better logo | [Link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/217)|
 |Pitch app | [Link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/218)|
+|Fix all bugs from PP5| [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/199)|
