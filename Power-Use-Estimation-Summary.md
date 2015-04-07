@@ -8,4 +8,4 @@ ac9dad120eaf227f53cbc14801fc9bf85c9e8774 and 1a2481c30a0b185c41b9aa8dafc297f8043
 The output showed a significant difference in the number of calls after persistance/data storage was added.
 The major changes were for syscall clock_gettime (12.95%), getpid (13.90%) gettimeofday (60.00%), and writev (13.39%). However there were two striking changes in the number of calls beyond this. For syscall getuid32, we saw a 233.33% increase. However for syscall restart_syscall we saw a decrease in number of calls by 60%. Overall these results are expected as adding data storage tends to be a fairly expensive operation for a mobile application.
 
-You can view the report [here](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/GreenAdvisor/report.html)
+You can view the report [here](https://github.com/CMPUT301W15T13/TravelPlanner/tree/master/GreenAdvisor)
