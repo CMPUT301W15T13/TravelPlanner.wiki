@@ -54,3 +54,6 @@ Formatting numbers inspired by user "Tony Ennis" on [Stackoverflow](http://stack
 
 - [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/ca/ualberta/cmput301w15t13/Models/ExpenseItem.java)
 
+On click listeners facilitated via [thi](http://martin.cubeactive.com/android-onclicklitener-tutorial/) tutorial on March 15 2015
+
+- [Code instance](https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlanner/src/dialogs/ClaimantChoiceDialogFragment.java)
