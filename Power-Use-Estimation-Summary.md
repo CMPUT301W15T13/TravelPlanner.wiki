@@ -1,5 +1,3 @@
-Try to estimate the power use of your application using the green advisor tool provided in the labs. Describe the output of the tool 1 reasonable paragraph provided on the wiki. The tool database and the the reports it generate should be committed to your git repo.
-
 We decided to run the Green Advisor tool to compare our application at at two major points: before network persistance, and after network persistance. 
 
 Here are the branches compared:
