@@ -1,37 +1,18 @@
-**For Tuesday April 7th All User Stories and Requirements will be implemented.**
+**After Beta release on Tuesday April 7th, we plan on continuing the development of the app with the following goals**
 
-[See Project Part 5 for related issues](https://github.com/CMPUT301W15T13/TravelPlanner/milestones
-/Project%20Part%205)
+[See Project Part 6 for related issues](https://github.com/CMPUT301W15T13/TravelPlanner/milestones/Project%20Part%206)
 
 [Initial release planning](https://github.com/CMPUT301W15T13/TravelPlanner/wiki/Initial-Release-Planning) for perspective
 
 **Milestones:**
 
-|Done by Tuesday March 24th, 2015 :|
-|---|
-
 | Description | Link |   
 |---|---|  
-| A Claimant can manually flag as expense item as incomplete | [US04.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/84) |
-| A Claimant experiences minimal required navigation while entering an expense item| [US04.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/87) |
-| A Claimant can filter Claims by Tags | [US03.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/58) |
-|As a group, decide what our new requirement cluster will be| [issue](https://github.com/CMPUT301W15T13/TravelPlanner/issues/165)|
-| The approver sees submitted claims sorted by Date | [US08.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/71)|
-
-
-|Done by Tuesday March 31st, 2015 :|
-|---|
-
-| Description | Link |   
-|---|---|  
-| A claimant can view any attatched photograph                                     |[US06.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/62) |
-| A claimant can delete any attatched photo-receipt|[US06.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/63)|
-| Reciept image filesize ensured to be under 65536 bytes|[US06.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/64)|
-| A claimant receives a visual warning when trying to submit an incomplete clam| [US07.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/66)|
-| A submitted claim not approved has a status of returned and can be edited|[US07.03.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/67)|
-| A submitted claim which is approved has a status of approved and cannot be edited|[US07.04.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/68)|
-| A claimant can see the name of the approver and any of their comments | [US07.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/69)|
-|Approver can view attached Photographic receipts|[US08.05.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/74)|
-|Tags managed | [US03.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/57)|
-|An Approver cannot return or approve it's own submitted claims | [US08.09.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/80)|
-|An Approver can add a comment to a submitted claim | [US08.06.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/77)|
+| MultiThreading and efficiency | [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/41) |
+| Full User testing| [Link} (https://github.com/CMPUT301W15T13/TravelPlanner/issues/214)|
+| Investigate new features and layouts | [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/215)|
+| Ensure A Claimant experiences minimal required navigation while entering an expense item| [US04.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/87) |
+|As a group, implement a new requirement cluster will be| [issue](https://github.com/CMPUT301W15T13/TravelPlanner/issues/165)|\
+|Research more effective network storage| [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/216)|
+|Add a better logo | [Link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/217)|
+|Pitch app | [Link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/218)|
