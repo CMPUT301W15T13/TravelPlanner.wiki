@@ -7,3 +7,5 @@
 * ManageTagsFragment - Removed unused imports
 * ExpenseItem - Removed unused imports and suppress depreciated
 * ExpenseItemList - Removed unused imports 
+* Claim - Suppressed depreciated
+* Exceptions - Suppressed 
