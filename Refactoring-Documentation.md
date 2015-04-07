@@ -9,3 +9,4 @@
 * ExpenseItemList - Removed unused imports 
 * Claim - Suppressed depreciated
 * Exceptions - Suppressed 
+* ExpenseItemManger.xml and ExpenseViewLayout.xml - Fixed some formatting warnings
