@@ -2,7 +2,8 @@ Try to estimate the power use of your application using the green advisor tool p
 
 We decided to run the Green Advisor tool to compare our application at at two major points: before network persistance, and after network persistance. 
 
-Here are the branches compared 
+Here are the branches compared:
+
 *ac9dad120eaf227f53cbc14801fc9bf85c9e8774* and 
 *1a2481c30a0b185c41b9aa8dafc297f80432e127*
 
