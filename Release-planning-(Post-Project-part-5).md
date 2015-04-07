@@ -9,7 +9,7 @@
 | Description | Link |   
 |---|---|  
 | MultiThreading and efficiency | [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/41) |
-| Full User testing| [Link} (https://github.com/CMPUT301W15T13/TravelPlanner/issues/214)|
+| Full User testing| [Link] (https://github.com/CMPUT301W15T13/TravelPlanner/issues/214)|
 | Investigate new features and layouts | [link](https://github.com/CMPUT301W15T13/TravelPlanner/issues/215)|
 | Ensure A Claimant experiences minimal required navigation while entering an expense item| [US04.08.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/87) |
 |As a group, implement a new requirement cluster will be| [issue](https://github.com/CMPUT301W15T13/TravelPlanner/issues/165)|\
