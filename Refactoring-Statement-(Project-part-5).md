@@ -20,6 +20,6 @@
 - Tests - Removed unused imports
 - Renamed the photo activity used to receipt images 
 
-** Matthew @ 4/7/2015 **
+**Matthew @ 4/7/2015**
 - ClaimActivity - No longer uses fragments and fragment managers, it's delegated to a new class ClaimFragmentNavigator.
 - Removed all claim warnings.
