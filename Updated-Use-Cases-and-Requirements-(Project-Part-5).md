@@ -608,3 +608,88 @@
 3.1.1  User is informed via prompt and app switches to offline mode  
 3.1.2  Allow user to create a temporary offline account  
 3.1.3  Allow user to create a file that can be imported to his online account later  
+
+### Use Case Name: H1 - set home geolocation
+**Participating Actors**: Claimant 
+**Goal**: set home geolocation
+**Trigger**: User selects set home geolocation button 
+**Pre-condition**:  -  User logs in
+**Post-Condition**: Home location set  
+**Qualities**: makes app more robust
+**Constraints**: Dependent on google maps API
+**Notes**: 
++ [US010.01.01 ](https://github.com/CMPUT301W15T13/TravelPlanner/issues/177)
++ As a claimant, I want to set my home geolocation.
+
+**Basic Flow**:  
+1. User opens the app  
+2. User Logs in
+3. User selects "Set Home Geolocation"
+4. User promted with options
+5. User follows instructions
+6. User Sets home geolocation 
+
+**Exceptions**:  
+5.1 InvalidInput 
+5.1.1 User is informed via prompt
+5.1.2 No geolocation is set
+5.1.3 User may try again
+
+[Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
+
+### Use Case Name: H2 - specify geolocation assisted by my mobile device
+**Participating Actors**: Claimant 
+**Goal**: set geolocation with phone help
+**Trigger**: User selects set home geolocation button or to add geolocation to claim or expenseItem
+**Pre-condition**:  - User logs in
+**Post-Condition**: N/A
+**Qualities**: makes app more robust
+**Constraints**: Dependent on google maps API
+**Notes**: 
++ [US010.02.01](https://github.com/CMPUT301W15T13/TravelPlanner/issues/178)
++ As a claimant, I want to specify a geolocation assisted by my mobile device (e.g., GPS) or manually using a map.
+
+**Basic Flow**:  
+1. User opens the app  
+2. User Logs in
+3. User selects option to add geolocation
+4. User promted with options
+5. One of those options is to pick from a map
+6. System shows User-Friendly map
+7. System interperets choice as location
+8. Geolocation is added 
+
+**Exceptions**:  
+6.1 RuntimeException
+6.1.1 It is possible the google API crashes
+
+[Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
+
+As a claimant, I want to view any set or attached geolocation using a map.
+### Use Case Name: H3 - view set geolocation using a map
+**Participating Actors**: Claimant 
+**Goal**: view any set or attached geolocation using a map.
+**Trigger**: User selects set home geolocation button 
+**Pre-condition**:  - User logs in, has set geolocation somewhere
+**Post-Condition**: N/A  
+**Qualities**: makes app more robust
+**Constraints**: Dependent on google maps API
+**Notes**: 
++ [US010.03.01 ](https://github.com/CMPUT301W15T13/TravelPlanner/issues/179)
++ As a claimant, I want to view any set or attached geolocation using a map.
+
+**Basic Flow**:  
+1. User opens the app  
+2. User Logs in
+3. User selects item made with geolocation or chooses to make one
+4. User chooses to view item
+5. User presented with option to view geolocation
+6. Map opens showing location
+7. User exits map view
+
+**Exceptions**:  
+6.1 RuntimeException
+6.1.1 It is possible the google API crashes
+
+[Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
+
