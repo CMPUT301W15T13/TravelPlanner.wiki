@@ -609,7 +609,7 @@
 3.1.2  Allow user to create a temporary offline account  
 3.1.3  Allow user to create a file that can be imported to his online account later  
 
-### Use Case Name: H1 - set home geolocation
+### Use Case Name: K1 - set home geolocation
 **Participating Actors**: Claimant 
 **Goal**: set home geolocation
 **Trigger**: User selects set home geolocation button 
@@ -637,7 +637,7 @@
 
 [Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
 
-### Use Case Name: H2 - specify geolocation assisted by my mobile device
+### Use Case Name: K2 - specify geolocation assisted by my mobile device
 **Participating Actors**: Claimant 
 **Goal**: set geolocation with phone help
 **Trigger**: User selects set home geolocation button or to add geolocation to claim or expenseItem
@@ -666,7 +666,7 @@
 [Junit test code] (https://github.com/CMPUT301W15T13/TravelPlanner/blob/master/TravelPlannerTest/src/ca/ualberta/cmput301w15t13/test/GeoLocationTests.java)
 
 As a claimant, I want to view any set or attached geolocation using a map.
-### Use Case Name: H3 - view set geolocation using a map
+### Use Case Name: K3 - view set geolocation using a map
 **Participating Actors**: Claimant 
 **Goal**: view any set or attached geolocation using a map.
 **Trigger**: User selects set home geolocation button 
