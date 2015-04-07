@@ -1,5 +1,5 @@
 **James @ 4/6/2015**
-* ExpenseListSingleTon - Removed was not needed  
+* ExpenseListSingleTon - Removed. This class was not needed  
 * ExpenseAdapter - Suppress depreciated warning  
 * ExpenseItemViewFragment - Removed unused imports and unused variables  
 * ExpenseItemListFragment - Removed unused imports and unused variables  
