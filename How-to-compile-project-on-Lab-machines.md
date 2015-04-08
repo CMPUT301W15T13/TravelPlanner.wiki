@@ -13,7 +13,7 @@ If the project doesn't compile on lab machines due to a googlePlay services pack
 
 5) In your regular workspace delete the current google play services lib package
 
-6) Copy the package in the newly cloned directory to your regular workspace
+6) Copy the same package in the newly cloned directory to your regular workspace
 
 7) In eclipse run project --> clean
 
