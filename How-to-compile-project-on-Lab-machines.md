@@ -4,7 +4,8 @@ If the project doesn't compile on lab machines due to a googlePlay services pack
 
 2) Navigate into the travelPlanner folder
 
-3) run the following commands
+3) run the following commands:
+
     git checkout .
     git checkout eb37fe7fde939b4e2c9965e305b7571d99933a94
 
